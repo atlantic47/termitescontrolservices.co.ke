@@ -33,7 +33,7 @@ export async function generateMetadata({
       title: product.metaTitle,
       description: product.metaDescription,
       type: "website",
-      images: [{ url: `https://termitescontrolservices.co.ke${product.image}` }],
+      images: [{ url: `https://www.termitescontrolservices.co.ke${product.image}` }],
     },
   };
 }
@@ -72,14 +72,14 @@ export default async function ProductPage({
     "@type": "Product",
     name: product.name,
     description: product.description,
-    image: `https://termitescontrolservices.co.ke${product.image}`,
+    image: `https://www.termitescontrolservices.co.ke${product.image}`,
     category: "Termiticide / Pesticide",
     offers: {
       "@type": "Offer",
       priceCurrency: "KES",
       price: product.price,
       availability: "https://schema.org/InStock",
-      url: `https://termitescontrolservices.co.ke/shop/${product.slug}`,
+      url: `https://www.termitescontrolservices.co.ke/shop/${product.slug}`,
       seller: { "@type": "Organization", name: "Pestraid Kenya" },
     },
     aggregateRating: {

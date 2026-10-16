@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description:
       "PCPB-registered termiticides available for purchase. Termidor 96SC, Premise 200SC, Metro 200SC, Termiguard 200SL, Undertaker 480EC. Order via WhatsApp – delivery across Kenya.",
     type: "website",
-    url: "https://termitescontrolservices.co.ke/shop",
+    url: "https://www.termitescontrolservices.co.ke/shop",
   },
 };
 
@@ -293,7 +293,7 @@ export default function ShopPage() {
     name: "Termite Pesticides - Buy Online in Kenya",
     description:
       "PCPB-registered termiticides available for purchase in Kenya. Termidor 96SC, Premise 200SC, Metro 200SC, Termiguard 200SL, Undertaker 480EC.",
-    url: "https://termitescontrolservices.co.ke/shop",
+    url: "https://www.termitescontrolservices.co.ke/shop",
     numberOfItems: products.length,
     itemListElement: products.map((p, i) => ({
       "@type": "ListItem",
@@ -302,7 +302,7 @@ export default function ShopPage() {
         "@type": "Product",
         name: p.name,
         description: p.description,
-        image: `https://termitescontrolservices.co.ke${p.image}`,
+        image: `https://www.termitescontrolservices.co.ke${p.image}`,
         category: "Termiticide / Pesticide",
         offers: {
           "@type": "Offer",

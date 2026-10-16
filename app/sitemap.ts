@@ -3,7 +3,7 @@ import fs from 'fs';
 import path from 'path';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://termitescontrolservices.co.ke';
+  const baseUrl = 'https://www.termitescontrolservices.co.ke';
 
   // Core Static Routes
   const staticRoutes = ['', '/about', '/contact', '/services', '/blog'].map((route) => ({

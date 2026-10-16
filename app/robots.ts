@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = 'https://termitescontrolservices.co.ke';
+  const baseUrl = 'https://www.termitescontrolservices.co.ke';
   
   return {
     rules: {

@@ -101,7 +101,7 @@ In most cases, we can schedule treatment within 24-72 hours of a confirmed inspe
 For soil barrier treatments involving drilling and injection, we recommend staying away from treated areas for 4-6 hours while the termiticide dries and odour dissipates. Most residents can remain in unaffected rooms. We will advise you specifically during the inspection.
 
 **How do I know the treatment is working?**
-Our technicians schedule a follow-up inspection 30-60 days after treatment. Termite activity in treated zones should have ceased. Any residual activity is addressed under the warranty at no extra charge.
+Termite activity in treated zones should stop within a few weeks. If it returns within the cover period on your report, we re-treat free of charge.
 
 **Will treatment damage my garden or plants?**
 Registered non-repellent termiticides bind tightly to soil particles and pose minimal risk to established garden plants when applied by a licensed professional. We take care to avoid direct contact with vegetable gardens or water features.

@@ -131,7 +131,7 @@ The chemicals required for effective termite soil treatment are only sold to lic
 Registered termiticides are formulated to bind to soil particles. Normal rainfall does not significantly reduce the effectiveness of a properly applied soil barrier treatment.
 
 **How do I know if the soil treatment has worked?**
-Within 4-8 weeks of treatment, termite activity in the treated zone should cease. Our technicians verify this during a scheduled follow-up visit.
+Within 4-8 weeks of treatment, termite activity in the treated zone should cease. If activity returns within the cover period on your report, we re-treat free of charge.
 
 ## Protect Your Property with Professional Soil Treatment
 

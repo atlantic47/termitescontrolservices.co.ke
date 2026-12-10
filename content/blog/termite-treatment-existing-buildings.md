@@ -107,11 +107,11 @@ All drill holes are sealed. The site is cleaned. Pestraid Kenya's technician con
 
 ### Day 3: Documentation
 
-A written treatment report, product data sheets, and the treatment warranty certificate are issued. For bank or insurance purposes, these documents are formatted to meet institutional requirements.
+A written treatment report is issued, with what we found, the products used, prevention advice and your cover period. Product data sheets are included, and the report can be used for bank or insurance purposes.
 
-### Day 60-90: Follow-Up Inspection
+### After Treatment
 
-A Pestraid Kenya technician revisits to confirm that termite activity has ceased in all treated areas. Any residual activity is addressed under the warranty at no additional cost.
+If termites return within your cover period and the advice was followed, we re-treat free of charge. An inspection before the long rains shows when a top-up is needed.
 
 ## How Much Does Termite Treatment for Existing Buildings Cost?
 

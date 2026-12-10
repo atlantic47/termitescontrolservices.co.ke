@@ -90,7 +90,7 @@ The following is a recommended integration schedule for a typical Nairobi reside
 | Superstructure complete (each block) | External perimeter treatment |
 | Sales launch | Certificates issued for each unit |
 | Occupation | Handover documentation including warranty letters |
-| Post-handover (annual) | Follow-up inspection programme |
+| Post-handover (annual) | Optional inspection before the long rains |
 
 ## Cost Planning for Developers
 
@@ -145,7 +145,7 @@ Protect your investment, satisfy your buyers' lenders, and deliver development p
 
 ### Contact Pestraid Kenya
 
-**Pestraid Kenya** - Kenya's Preferred Termite Control Partner for Developers.
+**Pestraid Kenya** runs Termites Control Services Kenya.
 
 - 📞 **Phone / WhatsApp:** [0710 907 628](tel:+254710907628)
 - 📧 **Email:** [sales@pestraid.co.ke](mailto:sales@pestraid.co.ke)

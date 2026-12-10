@@ -73,8 +73,8 @@ Once the building structure is complete and the external perimeter is accessible
 Pestraid Kenya issues:
 - A full pre-construction treatment certificate with all required information for banks and county councils
 - Application records with product batch numbers and dilution rates
-- A warranty covering the treatment period
-- A schedule for follow-up inspection visits
+- A written cover period, with free re-treatment if termites return within it
+- Advice on an annual inspection before the long rains
 
 ## New Building Termite Control for Different Construction Types
 

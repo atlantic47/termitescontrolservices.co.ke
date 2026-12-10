@@ -97,9 +97,9 @@ For a full profile of Premise (Imidacloprid), read our [Premise Termite Treatmen
 
 **Week 4-8:** Termite activity in the treated areas drops significantly. Mud tube construction ceases.
 
-**Week 6-12:** Full colony elimination is typically achieved. A scheduled Pestraid Kenya follow-up visit at this stage confirms the result.
+**Week 6-12:** Full colony elimination is typically achieved.
 
-If any residual activity is observed at the follow-up visit, supplementary treatment is applied at no additional cost under the warranty.
+If termites return within the cover period on your report, we re-treat free of charge.
 
 ## Frequently Asked Questions About Termidor in Kenya
 

@@ -99,7 +99,7 @@ Yes. Imidacloprid is one of the most extensively safety-tested pesticide active 
 
 **Weeks 6-12:** Significant decline in termite activity. By week 8-10, foraging from the treated structure typically ceases entirely.
 
-**Follow-up inspection (at 60-90 days):** Pestraid Kenya technicians revisit and verify the result. Any residual activity is addressed under warranty.
+**After treatment:** if termites return within the cover period on your report, we re-treat free of charge.
 
 ## Premise for Specific Kenyan Property Types
 

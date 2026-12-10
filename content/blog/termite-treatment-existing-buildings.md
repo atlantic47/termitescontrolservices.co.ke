@@ -33,7 +33,7 @@ This is the most common and most effective primary treatment method for existing
 
 **Best for:** Properties with garden access around the perimeter; most Kenyan residential houses.
 
-**Warranty:** 3-5 years depending on chemical product.
+**Cover:** the cover period is stated in your written report, with free re-treatment if termites return within it. Most homes cost KSh 8,000 to 15,000.
 
 Read the detailed process in [Termite Soil Treatment in Kenya](/blog/termite-soil-treatment-kenya).
 
@@ -115,15 +115,9 @@ A Pestraid Kenya technician revisits to confirm that termite activity has ceased
 
 ## How Much Does Termite Treatment for Existing Buildings Cost?
 
-| Property Type | Estimated Cost (KES) |
-|---|---|
-| 1-2 bedroom flat or maisonette | 8,000 - 18,000 |
-| 3-bedroom house | 18,000 - 35,000 |
-| 4-5 bedroom house | 32,000 - 65,000 |
-| Large house / complex | 60,000 - 120,000+ |
-| Commercial building | Quoted per site |
+Treating a finished building means trenching, rodding and drilling through slabs. **Most homes cost KSh 8,000 to 15,000.** Larger homes, heavy infestations and commercial buildings get a free inspection first, and you approve the price before any work starts.
 
-For a full cost breakdown and comparison across all treatment types, read our guides on [Termite Treatment Cost in Kenya](/blog/termite-treatment-cost-kenya) and [Termite Control Cost in Nairobi](/blog/termite-control-cost-nairobi).
+For a full cost breakdown, read our guides on [Termite Treatment Cost in Kenya](/blog/termite-treatment-cost-kenya) and [Termite Control Cost in Nairobi](/blog/termite-control-cost-nairobi).
 
 ## Is It Too Late If the Infestation Is Advanced?
 
@@ -142,7 +136,7 @@ Typically no. Residents can remain in unaffected rooms. Treated areas should be 
 Pestraid Kenya uses specialized small-diameter diamond bits to minimize the drill hole size. Holes are plugged with colour-matched grout or concrete. Visible damage to floor finishes is minimal and is repaired as part of the service.
 
 **Can the infestation return after treatment?**
-New colonies can establish themselves over time as the chemical barrier depletes. This is why Pestraid Kenya includes annual inspection visits in the warranty period and recommends retreatment before the warranty expires.
+New colonies can establish themselves over time as the chemical barrier depletes. This is why Pestraid Kenya recommends an annual inspection before the long rains, and a top-up before the cover period ends.
 
 **Does the treatment smell?**
 Modern non-repellent termiticides have minimal odour. Any slight smell from drilling and application dissipates within a few hours.

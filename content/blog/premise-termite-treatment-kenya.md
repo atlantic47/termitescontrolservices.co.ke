@@ -49,7 +49,7 @@ Both are excellent, PCPB-registered, non-repellent termiticides with proven perf
 | PCPB registration | Yes | Yes |
 | Best use case | Both pre and post-construction; budget-conscious projects | Projects where maximum longevity and colony elimination speed are priorities |
 
-For many standard residential treatment projects in Kenya, Premise 200SC delivers excellent results at a cost point that makes it attractive for property owners. For projects where maximum warranty period and fastest colony elimination are the priority, Termidor is usually specified.
+For many standard residential treatment projects in Kenya, Premise 200SC delivers excellent results at a cost point that makes it attractive for property owners. For projects where the longest-lasting barrier and fastest colony elimination are the priority, Termidor is usually specified.
 
 Read our full Termidor guide: [Termidor Termite Treatment in Kenya](/blog/termidor-termite-treatment-kenya).
 
@@ -79,7 +79,7 @@ The effective lifespan of an Imidacloprid soil barrier in Kenyan conditions is a
 - **Sandy loam soils** (Thika Road, coastal areas): 3-5 years
 - **High irrigation areas**: 3-4 years (higher water movement may leach Imidacloprid faster than Fipronil)
 
-Pestraid Kenya offers Premise treatment with a **3-year written warranty** including annual follow-up inspections. Renewal of treatment at the end of the warranty period is straightforward and typically costs less than the initial treatment, as the infrastructure is already in place.
+After a Premise treatment, Pestraid Kenya gives you a written report with the products used and your cover period, and free re-treatment if termites return during the cover period. Renewal at the end of the cover period is straightforward and typically costs less than the initial treatment.
 
 ## Is Premise Safe for Use in Kenyan Homes?
 

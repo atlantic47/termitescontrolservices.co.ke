@@ -68,9 +68,9 @@ Pestraid Kenya uses only Pest Control Products Board (PCPB)-registered termitici
 
 ## What Does Pre Construction Termite Treatment Cost in Kenya?
 
-Pre construction treatment is calculated per square metre of the building's ground floor footprint (the area of the slab to be treated). Typical rates in Kenya range from **KES 40-120 per square metre** depending on the chemical used, the number of application stages, and the location of the project.
+Pre construction treatment is **quoted per site, from the slab area and the foundation length**. The quote depends on the product used, the volume applied per square metre at the label rate, the number of application stages and the location of the project. Send your plans, or the slab area and foundation lengths, for a written quote.
 
-For a 200m² ground floor slab, expect to budget **KES 8,000-24,000** for the complete pre construction treatment. This is a very minor line item against the total construction budget and one of the highest-return investments a builder can make.
+The treatment is a very minor line item against the total construction budget and one of the highest-return investments a builder can make.
 
 For more detailed cost comparisons across treatment types, read [Termite Treatment Cost in Kenya](/blog/termite-treatment-cost-kenya).
 

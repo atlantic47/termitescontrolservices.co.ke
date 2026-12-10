@@ -14,7 +14,7 @@ function WhatsAppIcon({ className = "w-5 h-5" }: { className?: string }) {
 export const metadata: Metadata = {
   title: "Buy Termite Pesticides in Kenya | Termidor, Premise, Metro 200SC – Best Prices",
   description:
-    "Shop PCPB-registered anti-termite chemicals in Kenya. Buy Termidor 96SC, Premise 200SC, Metro 200SC, Termiguard 200SL and Undertaker 480EC online. Fast delivery across Nairobi. Trusted by 1,000+ Kenyan contractors and homeowners.",
+    "Shop PCPB-registered anti-termite chemicals in Kenya. Buy Termidor 96SC, Premise 200SC, Metro 200SC, Termiguard 200SL and Undertaker 480EC online. Fast delivery across Nairobi. Order by WhatsApp.",
   keywords:
     "buy termite pesticide Kenya, termidor 96sc price Kenya, premise 200sc Kenya, metro 200sc termiticide, termiguard 200sl, undertaker 480ec, anti-termite chemical Nairobi, termiticide supplier Kenya",
   alternates: { canonical: "/shop" },
@@ -43,7 +43,7 @@ const products = [
     protectionYears: "Up to 10 years",
     pcpb: "Yes - PCPB registered",
     description:
-      "Termidor 96SC is the world's leading termiticide, trusted by professional pest control operators across Kenya and globally. Its active ingredient, Fipronil, works through the revolutionary Transfer Effect - termites that contact the treated zone carry the chemical back to the colony, eliminating the queen and the entire nest. A single treatment provides up to 10 years of verified colony-free protection. Widely specified by architects, contractors, and lending institutions for both pre-construction and post-construction termite barriers in Kenya.",
+      "Termidor 96SC is a widely used professional termiticide, trusted by pest control operators in Kenya and abroad. Its active ingredient, Fipronil, works through the revolutionary Transfer Effect - termites that contact the treated zone carry the chemical back to the colony, eliminating the queen and the entire nest. A correctly applied treatment can protect the soil for up to 10 years. Often specified by architects and contractors for both pre-construction and post-construction termite barriers in Kenya.",
     useCases: [
       "Pre-construction soil barrier (under slabs)",
       "Post-construction perimeter trenching and injection",
@@ -51,7 +51,7 @@ const products = [
       "High-value commercial and residential property protection",
     ],
     whyChoose:
-      "No other product on the Kenyan market matches Termidor's combination of Transfer Effect speed, residual duration, and PCPB certification. It is the product of choice for 10-year warranty treatments.",
+      "Termidor combines Transfer Effect speed, long soil residual and PCPB registration. It is the usual choice when the longest protection is wanted.",
     reviews: [
       {
         name: "James Mutua",
@@ -91,7 +91,7 @@ const products = [
     protectionYears: "5-7 years",
     pcpb: "Yes - PCPB registered",
     description:
-      "Premise 200SC is a professional-grade termiticide powered by Imidacloprid, a neonicotinoid insecticide that disrupts the termite nervous system at sub-lethal doses. This slow-acting mechanism triggers the Transfer Effect - treated termites carry the chemical back to the colony before dying, resulting in full nest elimination. Premise is widely used across Kenya for residential soil barriers and is the preferred product for properties requiring a 5-7 year certified warranty. Its excellent safety profile and wide dilution flexibility make it practical for both large and small treatment sites.",
+      "Premise 200SC is a professional-grade termiticide powered by Imidacloprid, a neonicotinoid insecticide that disrupts the termite nervous system at sub-lethal doses. This slow-acting mechanism triggers the Transfer Effect - treated termites carry the chemical back to the colony before dying, resulting in full nest elimination. Premise is widely used across Kenya for residential soil barriers and is a popular choice for homes that need long-lasting protection at a lower cost than Termidor. Its excellent safety profile and wide dilution flexibility make it practical for both large and small treatment sites.",
     useCases: [
       "Residential post-construction soil barriers",
       "Pre-construction formation-level treatment",
@@ -99,7 +99,7 @@ const products = [
       "Medium-budget projects requiring colony elimination",
     ],
     whyChoose:
-      "Premise 200SC offers colony-killing Transfer Effect performance at a more accessible price point than Termidor. It is the go-to product for residential properties in Nairobi and across Kenya where a 5-year warranty is required.",
+      "Premise 200SC offers colony-killing Transfer Effect performance at a more accessible price point than Termidor. It is the go-to product for residential properties in Nairobi and across Kenya where good value and long protection both matter.",
     reviews: [
       {
         name: "Caroline Achieng",
@@ -139,7 +139,7 @@ const products = [
     protectionYears: "5-7 years",
     pcpb: "Yes - PCPB registered",
     description:
-      "Metro 200SC delivers the same active ingredient as Premise 200SC - Imidacloprid at 200 g/L - at a more competitive price, making it the smart mid-range choice for contractors and property managers treating multiple sites or larger projects. It provides full non-repellent soil barrier performance with colony elimination via the Transfer Effect. Metro 200SC is PCPB-registered in Kenya and meets the chemical specification requirements for 5-year treatment warranties. An excellent option for developers, landlords, and contractors managing treatment budgets across multiple units.",
+      "Metro 200SC delivers the same active ingredient as Premise 200SC - Imidacloprid at 200 g/L - at a more competitive price, making it the smart mid-range choice for contractors and property managers treating multiple sites or larger projects. It provides full non-repellent soil barrier performance with colony elimination via the Transfer Effect. Metro 200SC is PCPB-registered in Kenya and meets the chemical specification lenders usually ask for on treatment certificates. An excellent option for developers, landlords, and contractors managing treatment budgets across multiple units.",
     useCases: [
       "Bulk treatment of multiple residential units",
       "Developer and contractor projects",
@@ -508,15 +508,15 @@ export default function ShopPage() {
               },
               {
                 q: "What is the difference between Termidor 96SC and Premise 200SC?",
-                a: "Both are professional non-repellent termiticides with Transfer Effect colony elimination. Termidor 96SC uses Fipronil (96 g/L) and offers up to 10 years of protection. Premise 200SC uses Imidacloprid (200 g/L) and provides 5-7 years of protection at a slightly lower price. For maximum warranty period, choose Termidor. For excellent value with proven colony elimination, choose Premise.",
+                a: "Both are professional non-repellent termiticides with Transfer Effect colony elimination. Termidor 96SC uses Fipronil (96 g/L) and offers up to 10 years of protection. Premise 200SC uses Imidacloprid (200 g/L) and provides 5-7 years of protection at a slightly lower price. For the longest protection, choose Termidor. For excellent value with proven colony elimination, choose Premise.",
               },
               {
                 q: "Do you deliver outside Nairobi?",
                 a: "Yes. We deliver nationwide across Kenya including Mombasa, Kisumu, Nakuru, Eldoret, Thika, Machakos, Nyeri, Kisii, and all major towns. Delivery times vary by location - WhatsApp us on 0710 907 628 for your specific area.",
               },
               {
-                q: "Can I get a warranty certificate if I apply the chemical myself?",
-                a: "Treatment warranty certificates are issued when treatment is carried out by a licensed, PCPB-certified pest control operator. For DIY applications, we can advise on correct technique and provide product data sheets, but formal warranties are only issued for professionally applied treatments.",
+                q: "Can I get a treatment certificate if I apply the chemical myself?",
+                a: "A written treatment report with a cover period is issued only when a licensed, PCPB-certified pest control operator carries out the treatment. For DIY applications, we can advise on correct technique and provide product data sheets.",
               },
               {
                 q: "How do I calculate how much product I need?",
@@ -542,7 +542,7 @@ export default function ShopPage() {
             {[
               { title: "Termite Treatment Cost in Kenya", href: "/blog/termite-treatment-cost-kenya", desc: "Full 2026 price guide covering all treatment types and property sizes." },
               { title: "Termidor Termite Treatment", href: "/blog/termidor-termite-treatment-kenya", desc: "How Termidor 96SC works and why it is the number one choice in Kenya." },
-              { title: "Premise Termite Treatment", href: "/blog/premise-termite-treatment-kenya", desc: "Complete guide to Premise 200SC - how it works, dilution rates, and warranty." },
+              { title: "Premise Termite Treatment", href: "/blog/premise-termite-treatment-kenya", desc: "Complete guide to Premise 200SC - how it works, dilution rates, and how long it lasts." },
               { title: "Pre-Construction Treatment", href: "/blog/pre-construction-termite-treatment-kenya", desc: "When and how to apply soil treatment during construction for maximum protection." },
               { title: "Post-Construction Treatment", href: "/blog/post-construction-termite-treatment-kenya", desc: "Protecting existing buildings - trenching, drilling, and injection explained." },
               { title: "Termite Control Services", href: "/services", desc: "Let Pestraid Kenya's licensed technicians handle the full treatment for you." },

@@ -80,14 +80,9 @@ Every inspection concludes with a detailed [Termite Inspection Report](/blog/ter
 
 ## How Much Does a Termite Inspection Cost in Nairobi?
 
-Inspection fees in Nairobi typically range between **KES 3,000 and KES 8,000** depending on:
+For termite jobs, **Pestraid Kenya's inspection is free** and comes before the quote; you approve the price before any work starts. If you need a formal written report with photographs for a bank or legal process, ask for a quote when you book.
 
-- Property size - a one-bedroom apartment requires far less time than a five-bedroom house on a large compound
-- Number of storeys and accessibility of sub-floor and roof spaces
-- Whether a formal written report with photographs is required for a bank or legal process
-- Location within Nairobi or travel distance for surrounding counties
-
-This represents a very minor investment relative to the cost of [termite treatment for existing buildings](/blog/termite-treatment-existing-buildings) (KES 15,000-80,000+) or structural timber replacement. For a broader cost picture, see our detailed guide on [Termite Treatment Cost in Kenya](/blog/termite-treatment-cost-kenya).
+Most existing homes then cost KSh 8,000 to 15,000 to treat (see [termite treatment for existing buildings](/blog/termite-treatment-existing-buildings)), far less than structural timber replacement. For a broader cost picture, see our detailed guide on [Termite Treatment Cost in Kenya](/blog/termite-treatment-cost-kenya).
 
 ## Warning Signs That Should Prompt an Immediate Inspection
 

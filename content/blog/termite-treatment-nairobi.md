@@ -18,7 +18,7 @@ Effective termite treatment in Nairobi requires:
 - **Correct diagnosis** of species and infestation scope (see our guide on [signs of termite infestation in Kenya homes](/blog/termite-inspection-nairobi))
 - **Registered termiticides** approved for use in Kenya by the Pest Control Products Board (PCPB)
 - **Professional application equipment** - high-pressure injection rods, soil trenching tools, and drilling equipment
-- **A treatment warranty** backed by scheduled follow-up inspections
+- **A written cover period**, with free re-treatment if termites return within it
 
 The DIY vs Professional Termite Control comparison in our blog shows clearly why professional treatment consistently delivers better results over a longer period.
 
@@ -78,7 +78,7 @@ For specific guidance on timber floors and structures, see our posts on [Termite
 | Termite baiting system | Ongoing (annual subscription) |
 | Wood borate treatment | 10+ years (for timber not exposed to weather) |
 
-Pestraid Kenya provides a **written warranty** with every treatment and schedules follow-up inspections to verify efficacy throughout the warranty period.
+Pestraid Kenya gives you a **written report with your cover period** after every treatment, and re-treats free of charge if termites return within it.
 
 ## Termite Treatment Cost in Nairobi
 
@@ -86,10 +86,9 @@ Treatment costs depend heavily on the method, the size of the structure, accessi
 
 As a general indication:
 
-- **Small apartment (1-2 bedrooms):** KES 8,000-15,000
-- **Medium house (3-4 bedrooms):** KES 15,000-35,000
-- **Large residential property:** KES 35,000-80,000+
-- **Commercial properties:** Quoted per site after inspection
+- **Most homes:** KSh 8,000 to 15,000
+- **Larger homes and heavy infestations:** quoted after a free inspection
+- **Commercial properties:** quoted per site after a free inspection
 
 All quotes are provided free of charge following a [termite inspection](/blog/termite-inspection-nairobi).
 

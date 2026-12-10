@@ -471,7 +471,7 @@ export default function Home() {
                       
                       <div>
                          <h3 className="font-heading text-lg font-bold uppercase text-red mb-2">Understanding the Duration of Treatment Effectiveness</h3>
-                         <p className="text-sm text-gray-400">Homeowners often wonder how long our treatments last. Our methods are made to protect against termites for a long time. The length of protection depends on the treatment, the infestation's severity, and the environment. <strong>Our treatments can last from 5 to 10 years</strong>. This gives you peace of mind and keeps your home safe. It's important to check and maintain the treatment regularly.</p>
+                         <p className="text-sm text-gray-400">Homeowners often wonder how long our treatments last. Our methods are made to protect against termites for a long time. The length of protection depends on the treatment, the infestation's severity, and the environment. Modern soil treatments usually protect for several years. <strong>Your written report states your cover period, and if termites return within it, re-treatment is free.</strong> An inspection before the long rains shows when a top-up is needed.</p>
                       </div>
 
                       <div>

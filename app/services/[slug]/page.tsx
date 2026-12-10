@@ -27,7 +27,7 @@ const servicesData: Record<string, {
       },
       {
         title: "Unbroken Chemical Barrier",
-        description: "Because there are no walls, floors, or utilities in the way, our technicians can create a 100% continuous, unbroken chemical barrier across the entire building footprint."
+        description: "Because there are no walls, floors, or utilities in the way, our technicians can create a continuous, unbroken chemical barrier across the entire building footprint."
       },
       {
         title: "Total Peace of Mind",
@@ -51,7 +51,7 @@ const servicesData: Record<string, {
         description: "Immediately prior to the pouring of the concrete sub-slab, the entire hardcore/gravel surface is heavily sprayed to ensure no micro-fissures can be exploited by foraging termites."
       }
     ],
-    conclusion: "Don't leave the survival of your new property to chance. Pestraid Kenya uses only the highest quality, WHO-approved chemicals that guarantee protection for up to 10 years. We work directly with architects and site foremen to ensure our treatments seamlessly integrate with your construction timeline.",
+    conclusion: "Don't leave the survival of your new property to chance. Pestraid Kenya uses only PCPB-registered termiticides applied at the label rate, and gives you a written report with your cover period. We work directly with architects and site foremen to ensure our treatments seamlessly integrate with your construction timeline.",
     linkText: "Building a new home? Schedule your pre-construction treatment.",
     seoTarget: "pre construction termite control kenya"
   },
@@ -65,7 +65,7 @@ const servicesData: Record<string, {
     benefits: [
       {
         title: "Colony Elimination",
-        description: "We don't just repel termites; our treatments guarantee total colony collapse by utilizing the 'Transfer Effect' of modern non-repellent chemicals."
+        description: "We don't just repel termites; our treatments are designed to collapse the whole colony by utilizing the 'Transfer Effect' of modern non-repellent chemicals."
       },
       {
         title: "Minimal Disruption",
@@ -93,7 +93,7 @@ const servicesData: Record<string, {
         description: "A calculated volume of termiticide is pumped into the soil beneath your home. The drill holes are then professionally sealed and patched to match the surrounding floor."
       }
     ],
-    conclusion: "Post-construction termite eradication requires a deep understanding of structural engineering and termite biology. Pestraid Kenya has successfully rescued thousands of Kenyan homes from severe structural degradation. We follow up every treatment with a rigorous inspection schedule to ensure the colony never returns.",
+    conclusion: "Post-construction termite eradication requires a deep understanding of structural engineering and termite biology. We follow up every treatment with a rigorous inspection schedule to ensure the colony never returns.",
     linkText: "Seeing mud tubes? Get emergency post-construction treatment.",
     seoTarget: "termite treatment in nairobi homes"
   },
@@ -177,7 +177,7 @@ const servicesData: Record<string, {
         description: "The excavated soil is treated as it is returned to the trench, locking the chemical barrier in place, after which the landscaping is meticulously restored to its original state."
       }
     ],
-    conclusion: "Soil treatment remains the gold standard of global termite management. By trusting the seasoned professionals at Pestraid Kenya to fortify your perimeter, you are guaranteed unparalleled, long-term security. We strictly adhere to dosage and safety guidelines established by environmental boards.",
+    conclusion: "Soil treatment remains the gold standard of global termite management. By trusting the seasoned professionals at Pestraid Kenya to fortify your perimeter, you get long-term protection, with free re-treatment if termites return within your cover period. We strictly adhere to dosage and safety guidelines established by environmental boards.",
     linkText: "Protect your perimeter with anti-termite soil treatment.",
     seoTarget: "soil treatment for termites nairobi"
   },
@@ -185,7 +185,7 @@ const servicesData: Record<string, {
     title: "Commercial Termite Control",
     intro: [
       "For businesses operating in Kenya—whether you manage a warehousing facility, a luxury hotel, or a large-scale agricultural processing plant—a termite infestation represents a severe threat to both your infrastructure and your reputation.",
-      "Pestraid Kenya's Commercial Termite Control division is designed specifically for large-scale, high-stakes environments. We understand that commercial properties cannot afford downtime, health code violations, or structural safety hazards. Our solutions are discrete, scalable, and highly effective.",
+      "Pestraid Kenya's commercial termite control service is designed specifically for large-scale, high-stakes environments. We understand that commercial properties cannot afford downtime, health code violations, or structural safety hazards. Our solutions are discrete, scalable, and highly effective.",
       "We move beyond simple extermination, implementing robust, ongoing Integrated Pest Management (IPM) protocols. From installing extensive perimeter baiting matrices to conducting rapid emergency sub-slab treatments, we ensure that your business remains entirely uncompromised."
     ],
     benefits: [
@@ -216,10 +216,10 @@ const servicesData: Record<string, {
       {
         step: 3,
         title: "Ongoing Monitoring Contracts",
-        description: "We establish a routine maintenance and monitoring schedule, physically checking bait stations and high-risk areas monthly or quarterly to guarantee continuous defense."
+        description: "We establish a routine maintenance and monitoring schedule, physically checking bait stations and high-risk areas monthly or quarterly to keep the defence continuous."
       }
     ],
-    conclusion: "Protecting commercial assets requires an industrial-grade approach. Pestraid Kenya is the trusted partner for hundreds of businesses across Nairobi, Mombasa, and beyond. We combine relentless eradication techniques with professional discretion, ensuring your bottom line—and your building—remains totally secure.",
+    conclusion: "Protecting commercial assets requires an industrial-grade approach. Pestraid Kenya serves businesses across Nairobi and travels to Mombasa and other towns. We combine relentless eradication techniques with professional discretion, ensuring your bottom line—and your building—remains totally secure.",
     linkText: "Safeguard your business with commercial termite control.",
     seoTarget: "commercial termite control services kenya"
   }

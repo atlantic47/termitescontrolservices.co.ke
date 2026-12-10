@@ -77,8 +77,8 @@ Where active infestation is confirmed in specific timber elements, a supplementa
 After completion, Pestraid Kenya provides:
 - A detailed treatment completion report with a map of all treated areas
 - Product data sheets for all chemicals applied
-- A written **treatment warranty** (typically 3-5 years)
-- A schedule for follow-up inspection visits within the warranty period
+- Your **cover period**, stated in the written report
+- Free re-treatment if termites return during the cover period
 
 ## Chemicals Used in Post Construction Termite Treatment in Kenya
 
@@ -97,7 +97,7 @@ A professionally applied post construction soil barrier treatment using register
 - **Fipronil-based barriers:** 5-8 years under typical Kenyan soil and climate conditions
 - **Imidacloprid-based barriers:** 3-6 years
 
-Annual inspection visits (included in the warranty period) allow Pestraid Kenya technicians to detect any degradation in the barrier and apply supplementary treatments where needed before the warranty expires.
+An annual inspection before the long rains shows whether the barrier needs a top-up. If termites return within your cover period, re-treatment is free.
 
 ## Post Construction Treatment Cost in Kenya
 

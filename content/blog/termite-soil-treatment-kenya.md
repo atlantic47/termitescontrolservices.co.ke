@@ -92,13 +92,15 @@ This is the most commonly performed soil treatment in Kenya. Here is exactly how
 
 ## How Long Does Termite Soil Treatment Last in Kenya?
 
-| Product | Estimated Effective Life | Warranty Period |
-|---|---|---|
-| Fipronil (Termidor) | 5–10 years | 5 years with follow-up inspections |
-| Imidacloprid (Premise) | 3–7 years | 3–5 years with follow-up inspections |
-| Bifenthrin | 3–5 years | 3 years |
+| Product | Estimated Effective Life |
+|---|---|
+| Fipronil (Termidor) | 5–10 years |
+| Imidacloprid (Premise) | 3–7 years |
+| Bifenthrin | 3–5 years |
 
-Effective life in soil depends on soil type (clay soils hold chemicals longer than sandy soils), rainfall, irrigation, and the presence of sub-surface drainage. Pestraid Kenya's annual inspection visits during the warranty period allow early detection of any barrier degradation.
+Your own cover period is stated in your written report, with free re-treatment if termites return within it.
+
+Effective life in soil depends on soil type (clay soils hold chemicals longer than sandy soils), rainfall, irrigation, and the presence of sub-surface drainage. An annual inspection before the long rains shows when a top-up is needed.
 
 ## How Much Does Termite Soil Treatment Cost in Kenya?
 
@@ -107,9 +109,8 @@ Soil treatment cost is calculated based on the linear metres of perimeter to be 
 - [Termite Control Cost in Nairobi](/blog/termite-control-cost-nairobi)
 
 As a general guide:
-- **Pre-construction (per m² of slab):** KES 40–120
-- **Post-construction perimeter (per linear metre):** KES 400–900
-- **Standard 3-bedroom house full treatment:** KES 15,000–35,000
+- **Pre-construction:** quoted per site, from the slab area and the foundation length
+- **Existing homes:** most cost KSh 8,000 to 15,000; larger homes and heavy infestations get a free inspection first
 
 ## Is Termite Soil Treatment Safe?
 

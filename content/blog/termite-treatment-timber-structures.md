@@ -127,14 +127,7 @@ Read our guide on [Termite Inspection in Nairobi](/blog/termite-inspection-nairo
 
 ## Cost Guide: Termite Treatment for Timber Structures in Kenya
 
-| Treatment Type | Estimated Cost (KES) |
-|---|---|
-| Roof space boron treatment (small house) | 8,000 – 18,000 |
-| Roof space boron treatment (large house) | 15,000 – 35,000 |
-| External pergola / carport treatment | 4,000 – 10,000 |
-| Door frame boron treatment (per frame) | 800 – 1,800 |
-| Termiticide foam injection (per room / area) | 3,000 – 8,000 |
-| Full property timber + soil treatment | 25,000 – 70,000 |
+Timber work depends on how much timber is affected and how easy it is to reach: a roof space, a pergola, door frames or a whole property. It is **quoted after a free inspection**, and you approve the price before any work starts. Where the soil around the house also needs treating, most homes cost KSh 8,000 to 15,000 for that part.
 
 For broader cost context, read [Termite Treatment Cost in Kenya](/blog/termite-treatment-cost-kenya).
 

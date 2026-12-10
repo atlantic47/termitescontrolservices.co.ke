@@ -16,14 +16,14 @@ const areasData: Record<string, {
     description: "Nairobi's growing infrastructure and varied climate make it highly susceptible to subterranean termites. We offer rapid, targeted termite control and inspections for homes and commercial buildings throughout the capital.",
     intro: [
       "As Kenya's bustling capital and economic hub, Nairobi features a dense mix of residential estates, high-rise commercial buildings, and historic properties. Unfortunately, this rapid urban expansion often intersects with the natural habitats of highly destructive subterranean termites.",
-      "At Pestraid Kenya, we have deployed our specialized termite eradication teams across every major neighborhood in Nairobi—from the leafy suburbs of Karen and Muthaiga to the densely populated commercial zones of Westlands and the CBD.",
+      "Pestraid Kenya's termite team works from its office on Argwings Kodhek Road and treats properties across Nairobi, from the leafy suburbs of Karen and Muthaiga to the commercial zones of Westlands and the CBD.",
       "Our localized approach means we understand the exact soil compositions and varying moisture levels across the city, allowing us to deploy chemical barriers and baiting systems that are perfectly calibrated for Nairobi's unique environment."
     ],
     local_threats: "Nairobi's dual rainy seasons (March-May and October-December) create severe moisture traps around building foundations, triggering massive termite swarms (alates) that quickly establish new colonies in unprotected properties.",
     why_us: [
       "Rapid emergency dispatch to any location within the Nairobi Metropolitan area.",
       "Deep understanding of Nairobi's specific zoning and construction regulations.",
-      "Partnership with top real-estate developers for pre-construction soil treatments."
+      "Pre-construction soil treatment for new homes and developments, quoted per site."
     ]
   },
   mombasa: {
@@ -32,12 +32,12 @@ const areasData: Record<string, {
     intro: [
       "Mombasa's breathtaking coastal environment comes with a significant caveat for property owners: the sustained high humidity and year-round heat create an absolute paradise for termite colonies to thrive without interruption.",
       "Coastal properties face a dual threat. Not only do subterranean termites heavily attack foundations from the sandy soils, but highly resilient drywood termites can effortlessly colonize structural roof timbers, antique wooden furniture, and coastal resort decking.",
-      "Pestraid Kenya maintains a dedicated rapid-response team customized for the Mombasa region. Our treatments are specifically formulated to withstand the salty, humid coastal air without degrading, ensuring your beautiful beachfront home or commercial resort remains completely structurally sound."
+      "Pestraid Kenya's termite team travels from Nairobi to Mombasa for inspections and treatments, and the travel is included in your quote. We choose products and application rates that suit sandy, fast-draining coastal soils and humid air."
     ],
     local_threats: "The constant coastal humidity prevents timber from fully drying out, making it soft and incredibly easy for Drywood and Subterranean termites to consume rapidly. Hotels and beachfront properties are particularly at high risk.",
     why_us: [
       "Treatments specifically designed to adhere to sandy, highly-draining coastal soils.",
-      "Expertise in treating luxury resorts discretely without disrupting guest experiences.",
+      "Treatment scheduled around guests and operations for hotels and holiday homes.",
       "Advanced drywood termite management specifically for coastal timber framing."
     ]
   },
@@ -47,13 +47,13 @@ const areasData: Record<string, {
     intro: [
       "Situated on the shores of Lake Victoria, Kisumu experiences a unique micro-climate characterized by heavy localized afternoon rainfall and intense tropical heat. This combination creates incredibly lush soils that are heavily populated by aggressive subterranean termite species.",
       "For property owners in Kisumu, preventative termite management isn't a luxury; it's an absolute necessity. The lakeside moisture accelerates the speed at which a termite colony can consume load-bearing timber and breach foundational concrete slabs.",
-      "Pestraid Kenya's Kisumu division utilizes heavy-duty, moisture-resistant termiticides. We create deep chemical trenches that lock into the muddy or clay-heavy soils common in the region, ensuring the protective barrier isn't washed away during the heavy monsoons."
+      "When Pestraid Kenya's team travels from Nairobi to treat properties in Kisumu, we use moisture-resistant termiticides suited to wet soils. We create deep chemical trenches that lock into the muddy or clay-heavy soils common in the region, ensuring the protective barrier isn't washed away during the heavy monsoons."
     ],
     local_threats: "Lake Victoria's proximity means the water table is high in many parts of Kisumu. This drives termites upwards, causing them to aggressively seek out the dry, cellulose-rich environments found inside residential homes.",
     why_us: [
       "Specialized heavy-duty soil treatments engineered for high-moisture environments.",
-      "Deep expertise in protecting agricultural and lakeside commercial processing facilities.",
-      "Long-lasting warranties that hold up even during intense Kisumu rainy seasons."
+      "Treatment for homes, farms and lakeside commercial buildings, quoted after a free inspection.",
+      "A written cover period, with free re-treatment if termites return within it."
     ]
   },
   nakuru: {
@@ -62,12 +62,12 @@ const areasData: Record<string, {
     intro: [
       "As one of Kenya's fastest-growing cities, Nakuru is experiencing a massive boom in both suburban housing developments and commercial agriculture. However, building in previously undisturbed agricultural land often means building directly on top of massive, established termite super-colonies.",
       "In Nakuru, we frequently encounter massive termite mounds and aggressive foraging behavior. When natural food sources are cleared for development, these colonies immediately turn their attention to the nearest available timber—your new home or business.",
-      "Pestraid Kenya provides Nakuru residents with unparalleled protection. We focus heavily on pre-construction soil drenching for new developments and deploy advanced intercept-and-bait systems for established properties bordering agricultural land."
+      "Pestraid Kenya's termite team travels from Nairobi to Nakuru. We focus heavily on pre-construction soil drenching for new developments and deploy advanced intercept-and-bait systems for established properties bordering agricultural land."
     ],
     local_threats: "The transition of agricultural land into residential estates forces massive, starving termite colonies to aggressively attack new buildings in search of cellulose. Furthermore, the volcanic ash soils around the Rift Valley require specialized chemical application techniques.",
     why_us: [
-      "Extensive experience dealing with large-scale agricultural and Rift Valley soil profiles.",
-      "Preferred partner for new suburban estate developments in and around Nakuru.",
+      "Products and application rates chosen for Rift Valley volcanic soils.",
+      "Pre-construction treatment for new estates in and around Nakuru, quoted per site.",
       "Comprehensive post-construction baiting systems to neutralize large, aggressive mounds."
     ]
   }
@@ -167,7 +167,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                         <div className="bg-white h-12 w-12 rounded-full flex items-center justify-center shadow-sm text-red font-black text-xl flex-shrink-0 border border-gray-100">1</div>
                         <div>
                            <h5 className="font-bold text-navy uppercase text-sm mb-1">Local Inspection</h5>
-                           <p className="text-xs text-gray-500 leading-relaxed">Rapid dispatch of our {area.city}-based termite experts to assess the damage seamlessly.</p>
+                           <p className="text-xs text-gray-500 leading-relaxed">Our Nairobi-based termite team visits {area.city} to assess the damage before quoting.</p>
                         </div>
                      </div>
                      <div className="flex gap-4">
@@ -181,7 +181,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                         <div className="bg-white h-12 w-12 rounded-full flex items-center justify-center shadow-sm text-red font-black text-xl flex-shrink-0 border border-gray-100">3</div>
                         <div>
                            <h5 className="font-bold text-navy uppercase text-sm mb-1">Long-Term Safety</h5>
-                           <p className="text-xs text-gray-500 leading-relaxed">Continuous monitoring guarantees that {area.city} homes remain deeply protected for the next decade.</p>
+                           <p className="text-xs text-gray-500 leading-relaxed">Your written report states your cover period; if termites return within it, re-treatment is free.</p>
                         </div>
                      </div>
                   </div>

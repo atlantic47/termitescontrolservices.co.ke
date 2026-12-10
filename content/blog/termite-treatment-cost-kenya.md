@@ -1,14 +1,14 @@
 ---
 title: "Termite Treatment Cost in Kenya: 2026 Price Guide for Every Property Type"
 date: "2026-09-29"
-excerpt: "A transparent breakdown of termite treatment costs in Kenya for 2026 - covering pre-construction, post-construction, baiting systems, and inspections with actual price ranges by property size."
+excerpt: "What termite treatment costs in Kenya in 2026: what most existing homes pay, how new-build treatment is quoted, what a fair quote must include, and how the guarantee works."
 ---
 
 # Termite Treatment Cost in Kenya: 2026 Price Guide for Every Property Type
 
 One of the most common questions Pestraid Kenya receives is: *"How much does termite treatment cost in Kenya?"* It is a fair question, but one that does not have a single answer. Termite treatment cost in Kenya varies significantly depending on the type of treatment required, the size and construction type of the property, the severity of any existing infestation, and the location of the building.
 
-This guide provides the most detailed and transparent breakdown of termite treatment costs in Kenya available anywhere - with actual price ranges for every treatment type and property size category. It is designed to help you budget accurately, evaluate quotes from different providers, and understand exactly what you are paying for.
+This guide explains what drives the price, what most existing homes pay, how new-build treatment is quoted, and what a fair quote must include, so you can budget and compare quotes from different providers.
 
 ## Why Termite Treatment Cost Varies So Much in Kenya
 
@@ -27,128 +27,63 @@ A property with extensive concrete paving, tiling to the perimeter, or inaccessi
 An early-stage infestation detected through a routine [termite inspection in Nairobi](/blog/termite-inspection-nairobi) can often be treated with a standard perimeter barrier. A mature colony with active galleries throughout the structure may require supplementary wood treatment, targeted structural application, and more chemical volume.
 
 **5. Chemical Product Used**
-Premium non-repellent termiticides like Fipronil (Termidor) typically cost more than older generation products but deliver longer protection and superior colony elimination. The choice of product affects both upfront cost and the total cost of ownership over the treatment warranty period.
+Premium non-repellent termiticides like Fipronil (Termidor) typically cost more than older generation products but deliver longer protection and superior colony elimination. The choice of product affects both the upfront cost and how long the protection lasts.
 
 **6. Location**
-Properties in Nairobi, Mombasa, and other major cities may attract different pricing than properties in rural areas due to transport, site access, and competitive market rates. Read our dedicated [Termite Control Cost in Nairobi](/blog/termite-control-cost-nairobi) guide for city-specific pricing.
+Properties in Nairobi, Mombasa, and other major cities may attract different pricing than properties in rural areas due to transport, site access, and competitive market rates. Outside Nairobi, travel is added to the quote. Read our [Termite Control Cost in Nairobi](/blog/termite-control-cost-nairobi) guide for the city.
 
 ## Termite Treatment Cost in Kenya by Treatment Type
 
-### Pre-Construction Soil Treatment Cost
+### Existing Homes (Post-Construction Treatment)
 
-Applied before the floor slab is poured, this is the most cost-effective treatment type per square metre because soil access is unrestricted and application is straightforward.
+Treating a finished home means trenching, rodding and drilling through slabs, which takes longer than treating open ground. **Most homes cost KSh 8,000 to 15,000.** Larger homes, heavy infestations and commercial buildings get a free inspection first, and you approve the price before any work starts.
 
-Pestraid Kenya prices pre-construction treatment per square metre of slab footprint, with three protection tiers:
-
-| Protection Period | Rate per m² (KES) | What You Get |
-|---|---|---|
-| 5-Year Protection | **KES 200 per m²** | Full 3-stage barrier treatment using registered termiticide; 5-year written warranty |
-| 8-Year Protection | **KES 250 per m²** | Premium non-repellent barrier (Fipronil-based); enhanced application rate; 8-year warranty |
-| 10-Year Protection | **KES 300 per m²** | Maximum-rate Fipronil barrier with physical penetration sealing; 10-year warranty |
-
-**Example costs (150m² slab):**
-- 5-year protection: **KES 30,000**
-- 8-year protection: **KES 37,500**
-- 10-year protection: **KES 45,000**
-
-All tiers include foundation excavation treatment, backfill treatment, sub-slab formation level treatment, service penetration sealing, treatment certificate, and all follow-up inspections within the warranty period. Read the full process in our [Termite Treatment Before the Slab](/blog/termite-treatment-before-slab) guide.
-
-### Post-Construction Soil Barrier Treatment Cost
-
-Post-construction treatment covers buildings that are already completed. Unlike pre-construction treatment, the cost cannot be fixed to a standard per-m² rate because the extent of any existing infestation varies greatly from property to property.
-
-**A professional inspection is required before any post-construction treatment can be quoted.**
-
-The inspection allows Pestraid Kenya's technicians to:
+The inspection lets Pestraid Kenya's technicians:
 - Confirm whether an active infestation is present and how far it has spread
-- Assess which areas of the slab and perimeter require drilling and injection
+- Assess which areas of the slab and perimeter need drilling and injection
 - Identify any structural timber already affected that needs direct treatment
-- Produce a fixed-price, site-specific treatment quote
+- Give you a written, site-specific quote
 
-Contact Pestraid Kenya to book your inspection. Read the full treatment process in [Post Construction Termite Treatment in Kenya](/blog/post-construction-termite-treatment-kenya).
+Read the full treatment process in [Post Construction Termite Treatment in Kenya](/blog/post-construction-termite-treatment-kenya).
 
-### Termite Hill and Queen Removal Treatment
+### New Builds (Pre-Construction Soil Treatment)
 
-Where an active termite hill (mound) is present on or near the property, elimination of the queen and full colony is required before any soil barrier treatment can be effective. Pestraid Kenya's termite hill removal service includes:
+Pre-construction treatment is applied in stages before and during construction: foundation trenches, backfill, the formation level under the slab, service pipes and the final external perimeter. Because every building is different, **it is quoted per site, from the slab area and the foundation length.** Send your plans, or the slab area and foundation lengths, and you will receive a written quote.
 
-- Physical mound destruction and excavation to the queen chamber
-- Direct injection of termiticide into the colony core
-- Treatment of all foraging galleries identified in the surrounding soil
-- Follow-up visit to confirm colony elimination
+A clear quote for a new house should list:
+- The product (for example Termidor or Premise) and its PCPB registration number
+- The dilution and the volume of mixed solution per square metre and per metre of trench, matching the label
+- The slab area and foundation length used for the calculation
+- Which stages are covered and how visits are coordinated with your contractor
+- The treatment certificate, and the cover period and its conditions
 
-**Starting from KES 19,500** - final cost depends on mound size, number of mounds, and extent of the infestation in the surrounding soil. Contact Pestraid Kenya for a site assessment and fixed quote.
+If two quotes differ a lot, compare these lines. A much cheaper quote often uses less product per square metre, skips a stage, or leaves out the external perimeter. Read the full process in our [Termite Treatment Before the Slab](/blog/termite-treatment-before-slab) guide.
 
-### Termite Baiting System Cost
+### Termite Hills, Baiting Systems and Timber Treatment
 
-Baiting systems involve installation of in-ground monitoring stations followed by loading with a slow-acting termite bait when activity is detected. There are two cost components:
-
-**Installation:** KES 15,000 - 45,000 depending on property perimeter (includes stations, installation, and first monitoring visit)
-
-**Annual maintenance:** KES 8,000 - 20,000 per year (includes quarterly monitoring visits and bait replenishment)
-
-Baiting systems are typically more expensive than a one-off soil treatment but are the preferred option for properties where drilling and trenching are not possible. Read the comparison in [Termite Baiting Systems vs Soil Treatments](/blog/termite-soil-treatment-kenya).
+Termite hill (queen and colony) removal, in-ground baiting systems and direct treatment of damaged timber depend heavily on the site: mound size, the length of the perimeter, and how much timber is affected. These are **quoted after a free inspection**, and you approve the price before any work starts. Read the comparison in [Termite Baiting Systems vs Soil Treatments](/blog/termite-soil-treatment-kenya).
 
 ### Termite Inspection Cost
 
-A professional [termite inspection](/blog/termite-inspection-nairobi) is always the first step before any treatment decision is made.
+For termite jobs, the [inspection](/blog/termite-inspection-nairobi) is **free** and comes before any quote. If you need a formal written inspection report for a property purchase or a bank, ask for a quote when you book.
 
-| Property Type | Inspection Cost (KES) |
-|---|---|
-| Apartment / bedsitter | 2,500 - 4,500 |
-| 1-3 bedroom house | 3,500 - 6,000 |
-| 4+ bedroom house or large property | 5,000 - 9,000 |
-| Pre-purchase inspection with formal report | 5,000 - 12,000 |
-| Commercial building inspection | Quoted per site |
+## Typical Scenarios
 
-In many cases, the inspection fee is credited against the treatment cost when Pestraid Kenya carries out both the inspection and the treatment.
+**New 3-bedroom house under construction:** send the plans or the slab area and foundation lengths; you receive a written per-site quote covering every treatment stage and the certificate.
 
-### Wood Treatment Supplementary Cost
+**Existing house with termite activity:** most homes cost KSh 8,000 to 15,000. A free inspection comes first for larger homes or heavy infestations, and the price is agreed before work starts.
 
-Where an active infestation has caused localized damage to specific timber elements, supplementary wood treatment is applied. This is priced per item or per room:
-
-- **Door frames (per frame):** KES 500 - 1,500
-- **Window frames (per frame):** KES 400 - 1,200
-- **Timber skirting boards (per room):** KES 1,000 - 3,000
-- **Roof space timber treatment:** KES 5,000 - 20,000 depending on roof area
-
-## Total Cost Scenarios: What Does Complete Termite Treatment Cost?
-
-### Scenario 1: New 3-Bedroom House Under Construction (180m² slab)
-
-| Protection Option | Cost |
-|---|---|
-| 5-year protection (KES 200/m²) | **KES 36,000** |
-| 8-year protection (KES 250/m²) | **KES 45,000** |
-| 10-year protection (KES 300/m²) | **KES 54,000** |
-
-All include: foundation treatment, backfill treatment, sub-slab treatment, penetration sealing, certificate, and warranty inspections.
-
-### Scenario 2: Existing House — Post-Construction Treatment
-
-Post-construction treatment is quoted after inspection only, as cost depends on the extent of infestation found.
-
-**Step 1:** Book a professional inspection (fee credited against treatment cost)
-**Step 2:** Receive a fixed-price treatment quote based on inspection findings
-**Step 3:** Treatment is carried out with a written warranty
-
-Contact Pestraid Kenya to begin the process.
-
-### Scenario 3: Property with Active Termite Hill
-
-- Termite hill / queen removal and colony treatment: **from KES 19,500**
-- Follow-up soil barrier treatment (pre- or post-construction): quoted after inspection
-- Treatment certificate and warranty: **included**
+**Property with an active termite hill:** a free inspection confirms the colony and how far it has spread; colony removal and any soil treatment are quoted together.
 
 ## What Is Included in the Price?
 
 When you engage Pestraid Kenya for termite treatment, your quoted price includes:
-- Pre-treatment inspection and site assessment
-- All chemicals and materials at the correct PCPB-specified application rates
+- The inspection and site assessment
+- All chemicals and materials at the label application rates for PCPB-registered products
 - Labour for all treatment stages
-- Post-treatment sealing of all drill holes
-- A written treatment completion report
-- A treatment warranty (5, 8, or 10 years depending on selected protection tier for pre-construction; as quoted for post-construction)
-- Scheduled follow-up inspection visits during the warranty period
+- Sealing of all drill holes
+- A written report with the products used, prevention advice and your cover period
+- Free re-treatment if termites return during the cover period
 
 ## What Is NOT Included in the Price?
 

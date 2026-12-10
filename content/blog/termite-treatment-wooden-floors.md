@@ -106,12 +106,7 @@ If you are planning to install new wooden flooring, follow these preventive step
 
 ## Termite Treatment for Wooden Floors: Cost Guide
 
-| Treatment Scenario | Estimated Cost (KES) |
-|---|---|
-| Sub-slab injection without floor removal (small area) | 8,000 – 18,000 |
-| Full perimeter + targeted sub-slab injection (typical house) | 20,000 – 40,000 |
-| Floor removal, full sub-slab treatment, re-installation preparation | 15,000 – 35,000 (treatment only; flooring reinstallation by others) |
-| Boron wood treatment of replacement timber battens | 2,000 – 6,000 |
+Treating the soil under and around a house with timber floors is priced like any existing-home treatment: **Most homes cost KSh 8,000 to 15,000.** Larger homes, heavy infestations and commercial buildings get a free inspection first, and you approve the price before any work starts. Jobs that need floor boards lifted, or timber battens treated before replacement, are quoted after the free inspection.
 
 Note: The cost of flooring removal, replacement boards, and reinstallation is separate from the termite treatment cost and is handled by a flooring specialist.
 
@@ -131,7 +126,7 @@ Sub-slab injection treatment for a standard room can be completed in 2–4 hours
 Only in rooms where drilling through the slab is required. In adjacent rooms, furniture can remain in place. Pestraid Kenya's technicians will advise on specific preparation required.
 
 **Can termites return to a treated floor?**
-Once the colony is eliminated through the Transfer Effect of the termiticide, that specific colony cannot return. However, new colonies can establish over time as the chemical barrier depletes. Annual inspections and timely re-treatment at the end of the warranty period prevent recurrence.
+Once the colony is eliminated through the Transfer Effect of the termiticide, that specific colony cannot return. However, new colonies can establish over time as the chemical barrier depletes. Annual inspections before the long rains and a timely top-up at the end of the cover period prevent recurrence.
 
 **Is wood floor termite treatment safe for indoor air quality?**
 Yes. Non-repellent termiticides applied to sub-slab soil have minimal above-slab vapour impact.

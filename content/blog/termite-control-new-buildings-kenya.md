@@ -112,14 +112,7 @@ Poor coordination is the most common reason new buildings miss the critical trea
 
 ## What Does Termite Control for a New Building Cost?
 
-| Building Size (Ground Floor Footprint) | Complete Programme Cost (KES) |
-|---|---|
-| Up to 100m² | 7,000 - 14,000 |
-| 100-200m² | 13,000 - 25,000 |
-| 200-400m² | 22,000 - 45,000 |
-| 400m²+ | Quoted per site |
-
-This is the all-inclusive cost for the complete programme: site survey, all treatment stages, documentation, certificate, and warranty. Read the full [Termite Treatment Cost in Kenya](/blog/termite-treatment-cost-kenya) guide for detailed breakdowns.
+New-building programmes are **quoted per site, from the slab area and the foundation length**. Send your plans, or the slab area and foundation lengths, and you receive a written quote covering the site survey, every treatment stage, documentation, the certificate and the cover period. Read the full [Termite Treatment Cost in Kenya](/blog/termite-treatment-cost-kenya) guide for what a good quote must include.
 
 ## Frequently Asked Questions
 

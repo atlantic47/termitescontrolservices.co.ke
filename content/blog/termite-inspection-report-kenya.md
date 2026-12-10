@@ -122,16 +122,7 @@ The report clearly states:
 
 ## What Does a Termite Inspection Report Cost in Kenya?
 
-| Property Type | Inspection and Report Cost (KES) |
-|---|---|
-| 1–2 bedroom apartment | 3,000 – 5,500 |
-| 3-bedroom house | 4,500 – 7,000 |
-| 4–5 bedroom house | 6,000 – 9,500 |
-| Large property / estate | 8,000 – 15,000 |
-| Commercial building | Quoted per site |
-| Pre-purchase inspection (formal bank-accepted format) | 5,500 – 12,000 |
-
-When Pestraid Kenya carries out both the inspection and the resulting treatment, the inspection fee is credited against the treatment cost.
+For termite jobs, Pestraid Kenya's inspection is **free** and comes before the quote. A formal written report for a property purchase, a bank or an insurer takes extra time to prepare, so ask for a quote when you book; the price is agreed before the visit.
 
 For a broader cost overview, read [Termite Treatment Cost in Kenya](/blog/termite-treatment-cost-kenya) and [Termite Control Cost in Nairobi](/blog/termite-control-cost-nairobi).
 

@@ -68,7 +68,7 @@ Pestraid Kenya's treatment team coordinates with the site foreman at each critic
 For each unit on the site, Pestraid Kenya issues:
 - An individual unit treatment certificate in the buyer's name (for mortgage applications)
 - A site-wide treatment summary record for the developer's compliance file
-- A warranty letter covering each unit for the specified warranty period
+- A warranty letter for each unit stating the cover period and its conditions
 
 All documentation is formatted for immediate submission to Kenyan banks and county councils.
 
@@ -100,28 +100,20 @@ Termite control for a development project should be treated as a fixed cost line
 - **Site-wide lump sum pricing** for projects where a comprehensive site survey enables a fixed-price contract
 - **Phased billing** aligned to construction draws, so treatment costs are matched against the construction finance drawdown schedule
 
-Typical development-scale pricing (as a guide):
+Development projects are quoted per site, from the slab area and the foundation length of each building type. Economies of scale apply: larger developments benefit from lower per-unit costs because the team mobilises to site once.
 
-| Development Scale | Indicative Per-Unit Treatment Cost |
-|---|---|
-| Small development (5-10 units, 100m² floor) | KES 10,000 - 16,000 per unit |
-| Medium development (10-50 units, 100-150m² floor) | KES 8,000 - 13,000 per unit |
-| Large development (50+ units) | Negotiated site-wide rate |
+## Example: What Can Happen Without Developer Termite Control
 
-Economies of scale apply - larger developments benefit from lower per-unit costs due to site mobilization efficiencies.
+Consider a 20-unit townhouse project completed without termite treatment during construction. Two years later, buyers in six units report termite activity in door frames, built-in wardrobes, and skirting boards.
 
-## Case Study: What Happens Without Developer Termite Control
+The developer then faces:
 
-A Nairobi developer completed a 20-unit townhouse project in 2021. No termite treatment was applied during construction. By 2023, buyers in six units had reported termite activity in door frames, built-in wardrobes, and skirting boards.
-
-The developer faced:
-
-- Post-construction treatment costs for all 20 units: approximately KES 500,000
+- Post-construction treatment of all 20 units, drilling through finished floors and paving
 - Timber replacement costs claimed by buyers: approximately KES 180,000
 - Legal costs associated with buyer complaints: KES 75,000
 - Delayed resale of remaining units while treatment was completed: estimated revenue impact of KES 800,000
 
-Total avoidable cost: approximately KES 1,555,000, against a treatment cost during construction of approximately KES 160,000 (KES 8,000 per unit x 20 units). The return on investment for correct termite control during construction was unmistakable.
+Together these costs run far beyond what treatment during construction would have cost. The return on investment for correct termite control during construction is unmistakable.
 
 ## Related Guides for Developers
 

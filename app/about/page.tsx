@@ -37,7 +37,7 @@ export default function About() {
                  Subterranean termites pose a massive threat to Kenyan homes. Our mission is to educate property owners, implement cutting-edge termite baiting and soil barrier systems, and completely eliminate wood-boring threats from your premises.
               </p>
               <p className="text-gray-600 mb-8 leading-relaxed">
-                 By leveraging years of experience, we tackle termite colonies at the source. Termites Control Services Kenya is the specialist termite service of <a href="https://pestraid.co.ke/" className="text-red font-semibold hover:underline">Pestraid Kenya</a>, a Nairobi pest control and fumigation company on Argwings Kodhek Road, Rose Avenue. It is not a separate company: the same team, phone number and office handle every termite job booked here, and Pestraid Kenya also treats other pests. Should you also face complications with dampness, checking out top-tier <a href="https://moldguardkenya.co.ke/" className="text-red font-semibold hover:underline" target="_blank" rel="dofollow noopener noreferrer" title="Mold Inspection and Eradication">mold inspection and eradication in Kenya</a> is highly advised. Furthermore, to ensure your building meets paramount safety standards, we work with <a href="https://naibunisystems.co.ke/shop/" target="_blank" rel="dofollow noopener noreferrer" className="text-red font-semibold hover:underline">Naibuni Systems</a> for quality fire extinguishers.
+                 We tackle termite colonies at the source, not just the termites you can see. Termites Control Services Kenya is the specialist termite service of <a href="https://pestraid.co.ke/" className="text-red font-semibold hover:underline">Pestraid Kenya</a>, a Nairobi pest control and fumigation company on Argwings Kodhek Road, Rose Avenue. It is not a separate company: the same team, phone number and office handle every termite job booked here, and Pestraid Kenya also treats other pests. Should you also face complications with dampness, checking out top-tier <a href="https://moldguardkenya.co.ke/" className="text-red font-semibold hover:underline" target="_blank" rel="dofollow noopener noreferrer" title="Mold Inspection and Eradication">mold inspection and eradication in Kenya</a> is highly advised. Furthermore, to ensure your building meets paramount safety standards, we work with <a href="https://naibunisystems.co.ke/shop/" target="_blank" rel="dofollow noopener noreferrer" className="text-red font-semibold hover:underline">Naibuni Systems</a> for quality fire extinguishers.
               </p>
 
               <ul className="space-y-4 mb-8">
@@ -51,7 +51,7 @@ export default function About() {
                 </li>
                 <li className="flex items-start">
                   <CheckCircle className="h-6 w-6 text-red mr-3 flex-shrink-0" />
-                  <span className="text-nav font-medium">Comprehensive warranties on our treatments</span>
+                  <span className="text-nav font-medium">A written cover period, with free re-treatment if termites return</span>
                 </li>
               </ul>
 

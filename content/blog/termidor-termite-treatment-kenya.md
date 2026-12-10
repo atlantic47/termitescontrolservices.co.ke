@@ -63,7 +63,7 @@ Termidor's longevity in soil has been extensively studied. In tropical condition
 - **Clay-rich soils:** 6-10 years (clay holds Fipronil well)
 - **High-irrigation sites (gardens, swimming pool surrounds):** 4-6 years due to higher water movement through soil
 
-Pestraid Kenya's Termidor treatments come with a **5-year written warranty** with annual follow-up inspection visits.
+After a Termidor treatment, Pestraid Kenya gives you a written report with the products used and your cover period, and free re-treatment if termites return during the cover period.
 
 ## Is Termidor Safe in a Kenyan Home?
 

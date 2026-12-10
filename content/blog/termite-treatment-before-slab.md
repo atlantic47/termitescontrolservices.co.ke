@@ -31,7 +31,7 @@ Once the floor slab is complete, the soil beneath it is entirely inaccessible. T
 - **Sealing** every drill hole
 - **Disruption** to floor finishes, tiles, carpets, and furniture
 
-This [post construction sub-slab treatment](/blog/post-construction-termite-treatment-kenya) is effective, but it is far more expensive, far more disruptive, and never achieves the complete and uniform coverage that an open formation-level treatment provides. The cost differential for a 200m² slab can be KES 10,000-25,000 in additional labour and materials.
+This [post construction sub-slab treatment](/blog/post-construction-termite-treatment-kenya) is effective, but it is far more expensive, far more disruptive, and never achieves the complete and uniform coverage that an open formation-level treatment provides. It also costs more in additional labour and materials.
 
 ## The Exact Process: Termite Treatment Before the Slab
 
@@ -82,7 +82,7 @@ The consequences of skipping this stage can take years to manifest - but they ar
 
 **Year 3-8:** Visible signs begin to appear: paint bubbling on skirting boards, hollow-sounding door frames, sticking doors. By this point, the colony has been feeding for years and the hidden structural damage is extensive.
 
-**Remediation cost:** The post-infestation cost typically includes sub-slab drilling treatment (KES 20,000-60,000), structural timber replacement (KES 50,000-300,000+), and floor finish reinstatement. Far more than the KES 8,000-24,000 the pre-slab treatment would have cost.
+**Remediation cost:** The post-infestation cost typically includes sub-slab drilling treatment, structural timber replacement (KES 50,000-300,000+), and floor finish reinstatement. Far more than the pre-slab treatment would have cost.
 
 For real-world context on infestation costs, read our guides on [Termite Treatment Cost in Kenya](/blog/termite-treatment-cost-kenya) and [How Termites Damage Your Home's Foundation](/blog/termite-treatment-existing-buildings).
 

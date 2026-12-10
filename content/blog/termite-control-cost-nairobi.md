@@ -1,7 +1,7 @@
 ---
 title: "Termite Control Cost in Nairobi: 2026 Price Guide by Estate and Property Size"
 date: "2026-09-29"
-excerpt: "A detailed 2026 guide to termite control costs in Nairobi - with real price ranges by property size, estate, and treatment type to help you budget accurately and avoid being overcharged."
+excerpt: "What termite control costs in Nairobi in 2026: what most homes pay, how estates and soil types affect the price, how new builds are quoted, and how to avoid being overcharged."
 ---
 
 # Termite Control Cost in Nairobi: 2026 Price Guide by Estate and Property Size
@@ -34,21 +34,11 @@ Properties in outer Nairobi suburbs and satellite towns (Ngong, Rongai, Ruaka, K
 
 ## Termite Control Costs in Nairobi by Estate and Property Type
 
-The following ranges are based on Pestraid Kenya's 2026 pricing for standard treatment services in Nairobi:
+Prices below follow Pestraid Kenya's published Nairobi rates.
 
-### Nairobi Apartments and Flats
+### Nairobi Houses and Apartments (Existing Buildings)
 
-Post-construction treatment for apartments cannot be quoted at a fixed rate - the cost depends on the extent of any existing infestation found during inspection.
-
-**A professional inspection is required before treatment can be quoted.** The inspection fee is credited against the treatment cost when Pestraid Kenya carries out the work.
-
-Contact Pestraid Kenya to book an inspection for your apartment.
-
-### Nairobi Residential Houses
-
-Post-construction treatment for houses is also quoted after inspection. The scope of work - and therefore the cost - varies significantly depending on how far any infestation has spread and how accessible the building's foundation perimeter is.
-
-**Book an inspection to receive a fixed-price treatment quote specific to your property.**
+Treating a finished home means trenching, rodding and drilling through slabs. **Most Nairobi homes cost KSh 8,000 to 15,000.** Larger homes, heavy infestations and apartment blocks get a free inspection first, and you approve the price before any work starts.
 
 ### Nairobi by Estate: What to Expect
 
@@ -66,20 +56,7 @@ Post-construction treatment for houses is also quoted after inspection. The scop
 
 ## Pre-Construction Treatment Costs in Nairobi
 
-For new buildings under construction in Nairobi and surrounding counties, Pestraid Kenya prices treatment per square metre of slab footprint across three protection tiers:
-
-| Protection Period | Rate per m² (KES) | What You Get |
-|---|---|---|
-| 5-Year Protection | **KES 200 per m²** | Full 3-stage barrier; 5-year written warranty |
-| 8-Year Protection | **KES 250 per m²** | Fipronil-based premium barrier; 8-year warranty |
-| 10-Year Protection | **KES 300 per m²** | Maximum-rate barrier + physical penetration sealing; 10-year warranty |
-
-**Example: 200m² Nairobi house slab**
-- 5-year protection: **KES 40,000**
-- 8-year protection: **KES 50,000**
-- 10-year protection: **KES 60,000**
-
-All tiers include foundation treatment, backfill treatment, sub-slab treatment, penetration sealing, treatment certificate, and all follow-up inspections within the warranty period.
+For new buildings under construction in Nairobi and surrounding counties, treatment is **quoted per site, from the slab area and the foundation length**. Send your plans, or the slab area and foundation lengths, and you will receive a written quote covering foundation trenches, backfill, the formation level under the slab, service pipes, the external perimeter and the treatment certificate.
 
 Read the complete process in our [Pre-Construction Termite Treatment](/blog/pre-construction-termite-treatment-kenya) and [Termite Treatment Before Slab](/blog/termite-treatment-before-slab) guides.
 
@@ -92,17 +69,11 @@ If an active termite mound (hill) is found on your property, the colony includin
 - Treatment of surrounding soil galleries
 - Follow-up visit to confirm full colony elimination
 
-**Starting from KES 19,500** - final price depends on mound size, number of mounds, and the extent of colony spread in the surrounding soil. Contact Pestraid Kenya for a site assessment.
+The price depends on mound size, the number of mounds and how far the colony has spread, so it is **quoted after a free inspection**. You approve the price before any work starts.
 
 ## Termite Inspection Cost in Nairobi
 
-Before any treatment, a professional inspection is essential. In Nairobi, Pestraid Kenya's inspection fees are:
-
-- **Standard inspection report:** KES 3,000 - 6,000
-- **Formal pre-purchase inspection with bank-accepted report:** KES 5,500 - 10,000
-- **Commercial building inspection:** Quoted per site after brief details
-
-When you proceed with treatment through Pestraid Kenya, the inspection fee is typically credited against the treatment cost.
+Before any treatment, a professional inspection is essential. For termite jobs, **Pestraid Kenya's inspection is free** and comes before the quote. If you need a formal written inspection report for a property purchase or a bank, ask for a quote when you book.
 
 ## Why the Cheapest Termite Control Quote in Nairobi Can Cost You More
 
@@ -113,31 +84,30 @@ Every year, Nairobi property owners call Pestraid Kenya after a cheap treatment 
 - **Incomplete application** - only accessible areas treated, leaving key entry points untreated
 - **No documentation** - no treatment report, no warranty, no certificate for banks or insurance purposes
 
-A failed termite treatment does not just waste money - it gives the colony months or years of additional feeding time, dramatically increasing structural damage costs. Read [DIY vs Professional Termite Control](/blog/termite-treatment-nairobi) for more context on why credentials matter.
+A failed termite treatment does not just waste money - it gives the colony months or years of additional feeding time, dramatically increasing structural damage costs. Read our guide to [termite treatment in Nairobi](/blog/termite-treatment-nairobi) for more context on why credentials matter.
 
 ## What Is Included in Pestraid Kenya's Termite Control Price?
 
 Every treatment quoted by Pestraid Kenya in Nairobi includes:
 
-✅ Pre-treatment inspection and site survey
+✅ Inspection and site survey
 ✅ All PCPB-registered chemicals at correct label application rates
 ✅ Labour for all treatment stages (trenching, drilling, injection, sealing)
-✅ Post-treatment sealing of all drill holes
-✅ A written treatment completion report with photographs
-✅ A treatment certificate accepted by Kenyan banks and county councils
-✅ A written warranty (5, 8, or 10 years for pre-construction depending on selected tier; as quoted for post-construction)
-✅ Scheduled follow-up inspection visits during the warranty period
+✅ Sealing of all drill holes
+✅ A written report with the products used, prevention advice and your cover period
+✅ A treatment certificate
+✅ Free re-treatment if termites return during the cover period
 
 ## Frequently Asked Questions: Termite Control Cost in Nairobi
 
 **Is termite control cost in Nairobi higher than in other Kenyan cities?**
-Prices for equivalent work are broadly comparable across major Kenyan cities. Nairobi properties are often larger and more complex, which can increase the total cost even at similar per-metre or per-m² rates.
+Prices for equivalent work are broadly comparable across major Kenyan cities. Nairobi properties are often larger and more complex, which can increase the total cost. Outside Nairobi, travel is added to the quote.
 
 **Can I get a free quote?**
 Yes. Pestraid Kenya provides free quotes after a site inspection. Contact us to schedule your inspection.
 
 **Do I need termite control even if I have no visible infestation?**
-Absolutely. Many infestations are invisible until they cause significant damage. Annual inspections and a valid treatment warranty are the most cost-effective strategy. See our guide to [termite inspection in Nairobi](/blog/termite-inspection-nairobi) for guidance.
+Absolutely. Many infestations are invisible until they cause significant damage. Regular inspections and a treatment that is still within its cover period are the most cost-effective strategy. See our guide to [termite inspection in Nairobi](/blog/termite-inspection-nairobi) for guidance.
 
 **Are there any hidden costs?**
 Pestraid Kenya provides fixed-price, all-inclusive quotes after inspection. There are no hidden costs. If additional work is discovered during treatment, we will inform you and seek approval before proceeding.

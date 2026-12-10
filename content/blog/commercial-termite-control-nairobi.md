@@ -112,14 +112,7 @@ For retail centres, the priority is protecting timber fit-outs, display structur
 
 ## Commercial Termite Control Cost in Nairobi
 
-Commercial treatment costs are always quoted after a site inspection, as the complexity, size, and construction type of commercial properties vary enormously. As a general guide:
-
-| Building Type | Estimated Treatment Cost |
-|---|---|
-| Small office (up to 500m²) | KES 25,000 - 60,000 |
-| Medium commercial building (500-2,000m²) | KES 55,000 - 150,000 |
-| Large commercial / industrial | Quoted per site |
-| Annual baiting maintenance contract | KES 15,000 - 50,000 per year |
+Commercial treatment is always **quoted after a free site inspection**, as the complexity, size and construction type of commercial properties vary enormously. Baiting and monitoring contracts are quoted the same way, and you approve the price before any work starts.
 
 For broader pricing context, read [Termite Treatment Cost in Kenya](/blog/termite-treatment-cost-kenya) and [Termite Control Cost in Nairobi](/blog/termite-control-cost-nairobi).
 
@@ -131,7 +124,7 @@ For broader pricing context, read [Termite Treatment Cost in Kenya](/blog/termit
 ✅ PCPB-registered chemicals applied by licensed technicians
 ✅ Treatment completion report with photographic documentation
 ✅ Treatment certificate accepted by Kenyan insurers, lenders, and regulatory bodies
-✅ Written warranty with scheduled follow-up visits
+✅ Written report with your cover period, and free re-treatment if termites return within it
 ✅ Named account manager for all ongoing communication
 
 ## Frequently Asked Questions: Commercial Termite Control

@@ -96,13 +96,13 @@ This survey is included at no additional charge when Pestraid Kenya is engaged f
 
 ## What Does a Full Pre Construction Prevention Programme Cost?
 
-A complete pre construction termite prevention programme for a typical Kenyan residential property (200m² slab) includes:
-- Site survey and colony elimination: included in treatment cost
-- Chemical soil barrier treatment (3 stages): KES 8,000-24,000
-- Physical barriers at penetration points: KES 3,000-8,000 (optional but recommended)
-- Certificate of treatment: included
+A complete pre construction termite prevention programme for a typical Kenyan residential property includes:
+- Site survey and colony elimination
+- Chemical soil barrier treatment in stages (trenches, backfill, formation level)
+- Physical barriers at service penetration points (optional but recommended)
+- A treatment certificate
 
-Total programme cost: typically **KES 11,000-32,000** - a negligible fraction of the total building cost for a guarantee that protects the entire structure.
+The programme is **quoted per site, from the slab area and the foundation length**, and it is a negligible fraction of the total building cost for a treatment that protects the entire structure.
 
 For comparison, a [post construction treatment](/blog/post-construction-termite-treatment-kenya) applied after the building is complete costs significantly more for less complete protection. Read our full [Termite Treatment Cost Kenya](/blog/termite-treatment-cost-kenya) guide for more detail.
 
@@ -119,7 +119,7 @@ As early as possible - ideally before the architect finalizes the construction d
 It varies. Many Nairobi contractors now include it as a standard line item, but many do not. Always check your BoQ (Bill of Quantities) and confirm with your contractor whether termite treatment is included and by which specialist.
 
 **How long does the prevention last?**
-Chemical barriers last 5-10 years depending on the product used. Physical barriers are permanent. After the chemical barrier's warranty period expires, a targeted [perimeter soil treatment](/services/anti-termite-soil-treatment) can be applied to renew protection.
+Chemical barriers last 5-10 years depending on the product used. Physical barriers are permanent. After the chemical barrier's cover period ends, a targeted [perimeter soil treatment](/services/anti-termite-soil-treatment) can be applied to renew protection.
 
 **Can I get a government-approved certificate?**
 Yes. Pestraid Kenya issues PCPB-compliant treatment certificates accepted by Kenyan county councils, banks, and mortgage institutions.

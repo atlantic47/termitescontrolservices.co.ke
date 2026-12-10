@@ -62,7 +62,7 @@ For buildings where drilling and trenching are not feasible - heritage buildings
 
 **Cost structure:** Initial installation + annual maintenance subscription.
 
-Read more in [Termite Baiting Systems vs Soil Treatments](/blog/termite-baiting-systems-vs-soil-treatments).
+Read more in [Termite Baiting Systems vs Soil Treatments](/blog/termite-soil-treatment-kenya).
 
 ## Treatment Method 4: Direct Wood Treatment
 
@@ -91,7 +91,7 @@ For a specialist assessment of your specific property, book a [termite inspectio
 
 ### Day 1: Pre-Treatment Inspection
 
-A thorough inspection is carried out first - mapping all termite activity, identifying entry points, assessing construction type, and planning the precise treatment method. Read what this involves in [What to Expect During a Professional Termite Treatment](/blog/what-to-expect-during-a-professional-termite-treatment).
+A thorough inspection is carried out first - mapping all termite activity, identifying entry points, assessing construction type, and planning the precise treatment method. Read what this involves in [What to Expect During a Professional Termite Treatment](/blog/post-construction-termite-treatment-kenya).
 
 ### Day 2-3: Treatment Application
 
@@ -131,7 +131,7 @@ No. Even if a building has had a significant termite infestation for several yea
 
 Pestraid Kenya has successfully treated buildings with multi-year infestations across Kenya. The key is to act once the infestation is identified rather than waiting.
 
-For context on what happens when infestations are ignored, read [The Dangers of Ignoring Termite Mud Tubes](/blog/the-dangers-of-ignoring-termite-mud-tubes).
+For context on what happens when infestations are ignored, read [The Dangers of Ignoring Termite Mud Tubes](/blog/termite-inspection-nairobi).
 
 ## Frequently Asked Questions
 
@@ -159,5 +159,7 @@ An existing building with no termite treatment is a building at risk. Don't wait
 
 - 📞 **Phone / WhatsApp:** [0710 907 628](tel:+254710907628)
 - 📧 **Email:** [sales@pestraid.co.ke](mailto:sales@pestraid.co.ke)
-- 🌐 **Website:** [www.pestraid.co.ke](https://pestraid.co.ke/)
+- 🌐 **Website:** [pestraid.co.ke](https://pestraid.co.ke/)
+- 🏢 **Office:** Argwings Kodhek Road, Rose Avenue, Nairobi
+- 🕒 **Hours:** Open 24 hours, 7 days
 - 📍 **Areas Served:** Nairobi, Mombasa, Kisumu, Nakuru, Thika, and all major Kenyan towns

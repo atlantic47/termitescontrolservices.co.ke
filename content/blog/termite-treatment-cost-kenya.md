@@ -86,7 +86,7 @@ Baiting systems involve installation of in-ground monitoring stations followed b
 
 **Annual maintenance:** KES 8,000 - 20,000 per year (includes quarterly monitoring visits and bait replenishment)
 
-Baiting systems are typically more expensive than a one-off soil treatment but are the preferred option for properties where drilling and trenching are not possible. Read the comparison in [Termite Baiting Systems vs Soil Treatments](/blog/termite-baiting-systems-vs-soil-treatments).
+Baiting systems are typically more expensive than a one-off soil treatment but are the preferred option for properties where drilling and trenching are not possible. Read the comparison in [Termite Baiting Systems vs Soil Treatments](/blog/termite-soil-treatment-kenya).
 
 ### Termite Inspection Cost
 
@@ -184,5 +184,7 @@ The best way to get an accurate termite treatment cost for your specific propert
 
 - 📞 **Phone / WhatsApp:** [0710 907 628](tel:+254710907628)
 - 📧 **Email:** [sales@pestraid.co.ke](mailto:sales@pestraid.co.ke)
-- 🌐 **Website:** [www.pestraid.co.ke](https://pestraid.co.ke/)
+- 🌐 **Website:** [pestraid.co.ke](https://pestraid.co.ke/)
+- 🏢 **Office:** Argwings Kodhek Road, Rose Avenue, Nairobi
+- 🕒 **Hours:** Open 24 hours, 7 days
 - 📍 **Areas Served:** Nairobi, Mombasa, Kisumu, Nakuru, Thika, and all major Kenyan towns

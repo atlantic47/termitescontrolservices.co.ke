@@ -1,21 +1,9 @@
 import Link from "next/link";
 import Container from "./Container";
-import { Facebook, Twitter, Instagram, Linkedin, MapPin, Phone, Mail, ArrowRight } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, ArrowRight } from "lucide-react";
+import { business, site } from "@/lib/business";
 
 export default function Footer() {
-  const pestraidServices = [
-    { name: "General Pest Control", url: "https://pestraid.co.ke/" },
-    { name: "Snake Control Services", url: "https://pestraid.co.ke/services/snake-control-services-and-pricing-in-kenya/" },
-    { name: "Rat & Rodents Control", url: "https://pestraid.co.ke/services/rat-and-rodents-control-service-and-pricing-in-kenya/" },
-    { name: "Termites Control", url: "https://pestraid.co.ke/services/termites-control-services-and-pricing-in-kenya/" },
-    { name: "Fleas Control", url: "https://pestraid.co.ke/services/fleas-control-services-and-pricing-in-kenya/" },
-    { name: "Bed Bugs Control", url: "https://pestraid.co.ke/services/bed-bugs-control-services-and-pricing-in-kenya/" },
-    { name: "Mosquitoes Control", url: "https://pestraid.co.ke/services/mosquitoes-and-sandflies-control-services-and-pricing-in-kenya/" },
-    { name: "Spider Control", url: "https://pestraid.co.ke/services/spider-control-services-and-pricing-in-kenya/" },
-    { name: "Houseflies Control", url: "https://pestraid.co.ke/services/houseflies-control-services-and-pricing-in-kenya/" },
-    { name: "Cockroaches Control", url: "https://pestraid.co.ke/services/cockroaches-control-services-and-pricing-in-kenya/" },
-  ];
-
   return (
     <footer className="bg-navy text-white pt-16">
       <Container>
@@ -34,18 +22,13 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-16">
           {/* Brand Info */}
           <div>
-            <Link href="/" className="font-heading text-2xl md:text-3xl font-black uppercase tracking-tighter mb-6 inline-block">
-              Pestraid <span className="text-red">Kenya</span>
+            <Link href="/" className="font-heading text-2xl font-black uppercase tracking-tighter mb-2 inline-block">
+              Termites <span className="text-red">Control</span> Services
             </Link>
+            <p className="text-gray-400 text-xs font-semibold mb-5">{site.tagline}</p>
             <p className="text-gray-300 mb-6 text-sm leading-relaxed">
-              Pestraid Kenya is the premier provider of specialized termite control and eradication services across Kenya. We protect your property with advanced, long-lasting solutions.
+              Termite inspection, soil treatment and colony elimination for homes, developers and businesses across Kenya, carried out by Pestraid Kenya&apos;s licensed technicians.
             </p>
-            <div className="flex space-x-4">
-              <a href="#" className="text-gray-300 hover:text-red transition-colors"><Twitter className="h-5 w-5" /></a>
-              <a href="#" className="text-gray-300 hover:text-red transition-colors"><Facebook className="h-5 w-5" /></a>
-              <a href="#" className="text-gray-300 hover:text-red transition-colors"><Instagram className="h-5 w-5" /></a>
-              <a href="#" className="text-gray-300 hover:text-red transition-colors"><Linkedin className="h-5 w-5" /></a>
-            </div>
           </div>
 
           {/* Quick Links */}
@@ -78,36 +61,36 @@ export default function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start">
                 <MapPin className="h-5 w-5 text-red mr-3 mt-0.5 flex-shrink-0" />
-                <span className="text-gray-300 text-sm">Argwings Kodhek Road, Rose Ave, Nairobi</span>
+                <span className="text-gray-300 text-sm">{business.address}</span>
               </li>
               <li className="flex items-start">
                 <Phone className="h-5 w-5 text-red mr-3 mt-0.5 flex-shrink-0" />
-                <span className="text-gray-300 text-sm">0710907628</span>
+                <a href={business.tel} className="text-gray-300 text-sm hover:text-red">{business.phone}</a>
               </li>
               <li className="flex items-start">
                 <Mail className="h-5 w-5 text-red mr-3 mt-0.5 flex-shrink-0" />
-                <span className="text-gray-300 text-sm">sales@pestraid.co.ke</span>
+                <a href={`mailto:${business.email}`} className="text-gray-300 text-sm hover:text-red">{business.email}</a>
+              </li>
+              <li className="flex items-start">
+                <Clock className="h-5 w-5 text-red mr-3 mt-0.5 flex-shrink-0" />
+                <span className="text-gray-300 text-sm">{business.hours}</span>
+              </li>
+              <li>
+                <a href={business.googleProfile} target="_blank" rel="noopener" className="text-gray-300 text-sm underline hover:text-red">
+                  Pestraid Kenya on Google
+                </a>
               </li>
             </ul>
           </div>
         </div>
 
-        {/* Pestraid Backlinks Section */}
-        <div className="border-t border-gray-800 py-10">
-          <h4 className="font-heading text-lg font-bold uppercase mb-6 text-center">Other Services Offered by Pestraid Kenya</h4>
-          <div className="flex flex-wrap justify-center gap-3">
-            {pestraidServices.map((service, index) => (
-              <a 
-                key={index} 
-                href={service.url} 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="text-xs bg-gray-800 text-gray-300 px-3 py-1.5 rounded-full hover:bg-red hover:text-white transition-colors"
-              >
-                {service.name}
-              </a>
-            ))}
-          </div>
+        {/* Operator: one plain link to the business that delivers every job */}
+        <div className="border-t border-gray-800 py-8 flex flex-col sm:flex-row items-center justify-center gap-4 text-center">
+          <span className="text-gray-400 text-sm">Termites Control Services Kenya is a service of</span>
+          <a href={business.url} className="inline-flex items-center" aria-label="Pestraid Kenya">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/pestraid-logo-white.webp" alt="Pestraid Kenya" width={150} height={30} loading="lazy" />
+          </a>
         </div>
       </Container>
       
@@ -115,7 +98,7 @@ export default function Footer() {
       <div className="bg-[#0a1a2b] py-6">
         <Container>
           <div className="text-center text-gray-400 text-sm">
-            &copy; {new Date().getFullYear()} Pestraid Kenya Termite Control. All Rights Reserved.
+            &copy; {new Date().getFullYear()} Termites Control Services Kenya, a Pestraid Kenya service. All rights reserved.
           </div>
         </Container>
       </div>

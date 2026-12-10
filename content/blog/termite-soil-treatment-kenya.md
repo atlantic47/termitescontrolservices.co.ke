@@ -124,7 +124,7 @@ Pestraid Kenya's technicians are trained in safe handling protocols, personal pr
 ## Frequently Asked Questions
 
 **Can I treat the soil myself?**
-The chemicals required for effective termite soil treatment are only sold to licensed pest control operators in Kenya. Consumer-grade products are insufficient. See [DIY vs Professional Termite Control](/blog/diy-vs-professional-termite-control) for the full comparison.
+The chemicals required for effective termite soil treatment are only sold to licensed pest control operators in Kenya. Consumer-grade products are insufficient. See [DIY vs Professional Termite Control](/blog/termite-treatment-nairobi) for the full comparison.
 
 **Will rain wash away the treatment?**
 Registered termiticides are formulated to bind to soil particles. Normal rainfall does not significantly reduce the effectiveness of a properly applied soil barrier treatment.
@@ -144,5 +144,7 @@ Termite soil treatment is the most reliable, most proven defence available for K
 
 - 📞 **Phone / WhatsApp:** [0710 907 628](tel:+254710907628)
 - 📧 **Email:** [sales@pestraid.co.ke](mailto:sales@pestraid.co.ke)
-- 🌐 **Website:** [www.pestraid.co.ke](https://pestraid.co.ke/)
+- 🌐 **Website:** [pestraid.co.ke](https://pestraid.co.ke/)
+- 🏢 **Office:** Argwings Kodhek Road, Rose Avenue, Nairobi
+- 🕒 **Hours:** Open 24 hours, 7 days
 - 📍 **Areas Served:** Nairobi, Mombasa, Kisumu, Nakuru, Thika, and all major Kenyan towns

@@ -15,8 +15,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!postData) return { title: "Post Not Found" };
 
   return {
-    title: `${postData.title} | Termite Control Blog Kenya`,
+    title: postData.title,
     description: postData.excerpt,
+    alternates: { canonical: `/blog/${slug}` },
   };
 }
 
@@ -50,7 +51,7 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
               <div className="bg-gray-50 rounded-xl p-8 border border-gray-100">
                  <h3 className="font-heading text-xl font-bold uppercase text-navy mb-4">Need Professional Help?</h3>
                  <p className="text-gray-600 mb-6">
-                    If you are dealing with termites or suspect an infestation in Kenya, our experts are ready to assist. Contact us for specialized termite solutions, or for general pest control like rodents and roaches, consider our partners at <a href="https://pestraid.co.ke/" target="_blank" rel="noopener noreferrer" className="text-red font-bold hover:underline">Pestraid Kenya</a>.
+                    If you are dealing with termites or suspect an infestation in Kenya, our experts are ready to assist. Contact us for specialised termite solutions. This site is a Pestraid Kenya service, and the same team handles rodents, cockroaches and other pests.
                  </p>
                  <div className="flex gap-4">
                     <Link href="/contact" className="bg-red text-white py-3 px-6 rounded-full font-bold uppercase text-sm hover:bg-navy transition-colors">

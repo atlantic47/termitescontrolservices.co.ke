@@ -160,5 +160,7 @@ Do not allow Kenya's most destructive pest to threaten your business premises, y
 
 - 📞 **Phone / WhatsApp:** [0710 907 628](tel:+254710907628)
 - 📧 **Email:** [sales@pestraid.co.ke](mailto:sales@pestraid.co.ke)
-- 🌐 **Website:** [www.pestraid.co.ke](https://pestraid.co.ke/)
+- 🌐 **Website:** [pestraid.co.ke](https://pestraid.co.ke/)
+- 🏢 **Office:** Argwings Kodhek Road, Rose Avenue, Nairobi
+- 🕒 **Hours:** Open 24 hours, 7 days
 - 📍 **Areas Served:** Nairobi, Mombasa, Kisumu, Nakuru, Thika, and all major Kenyan towns

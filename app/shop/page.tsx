@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     "Shop PCPB-registered anti-termite chemicals in Kenya. Buy Termidor 96SC, Premise 200SC, Metro 200SC, Termiguard 200SL and Undertaker 480EC online. Fast delivery across Nairobi. Trusted by 1,000+ Kenyan contractors and homeowners.",
   keywords:
     "buy termite pesticide Kenya, termidor 96sc price Kenya, premise 200sc Kenya, metro 200sc termiticide, termiguard 200sl, undertaker 480ec, anti-termite chemical Nairobi, termiticide supplier Kenya",
+  alternates: { canonical: "/shop" },
   openGraph: {
     title: "Buy Termite Pesticides in Kenya | Best Prices on Termidor, Premise & More",
     description:
@@ -309,22 +310,8 @@ export default function ShopPage() {
           priceCurrency: "KES",
           price: p.price,
           availability: "https://schema.org/InStock",
-          seller: { "@type": "Organization", name: "Pestraid Kenya" },
+          seller: { "@type": "LocalBusiness", "@id": "https://pestraid.co.ke/#business", name: "Pestraid Kenya" },
         },
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: (p.reviews.reduce((a, r) => a + r.rating, 0) / p.reviews.length).toFixed(1),
-          reviewCount: p.reviews.length,
-          bestRating: 5,
-          worstRating: 1,
-        },
-        review: p.reviews.map((r) => ({
-          "@type": "Review",
-          author: { "@type": "Person", name: r.name },
-          datePublished: r.date,
-          reviewRating: { "@type": "Rating", ratingValue: r.rating, bestRating: 5 },
-          reviewBody: r.text,
-        })),
       },
     })),
   };

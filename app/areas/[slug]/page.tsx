@@ -84,8 +84,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!area) return { title: "Area Not Found" };
   
   return {
-    title: `Termite Control ${area.city} | Professional Treatment by Pestraid Kenya`,
+    title: `Termite Control ${area.city} | Termites Control Services Kenya`,
     description: area.description,
+    alternates: { canonical: `/areas/${slug}` },
   };
 }
 
@@ -188,8 +189,8 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="mt-10 p-6 bg-navy rounded-2xl text-center shadow-lg">
                      <h5 className="font-heading text-lg font-bold uppercase text-white mb-2">Emergency Service</h5>
                      <p className="text-xs text-gray-300 mb-5">Available across {area.city} and surrounding sub-counties.</p>
-                     <a href="tel:0710907628" className="w-full bg-red text-white py-3 rounded-full font-bold uppercase text-sm inline-block hover:bg-white hover:text-navy transition-colors">
-                        Call 0710907628
+                     <a href="tel:+254710907628" className="w-full bg-red text-white py-3 rounded-full font-bold uppercase text-sm inline-block hover:bg-white hover:text-navy transition-colors">
+                        Call 0710 907 628
                      </a>
                   </div>
                </div>
@@ -202,10 +203,10 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
             <div className="md:w-2/3 mb-8 md:mb-0 relative z-10">
                <h2 className="font-heading text-3xl font-black uppercase text-white mb-4">Pest Control Beyond Termites</h2>
                <p className="text-gray-300 mb-4 text-lg leading-relaxed">
-                 Are you dealing with more than just termites? Whether it's a massive bed bug infestation, aggressive rodents, or dangerous snakes—we highly recommend our primary partner: <a href="https://pestraid.co.ke/" target="_blank" className="font-bold text-red hover:underline" rel="noopener noreferrer">Pestraid Kenya</a>.
+                 Are you dealing with more than just termites? Whether it's bed bugs, rodents or snakes, the same Pestraid Kenya team that treats termites can help.
                </p>
                <p className="text-gray-400 text-sm">
-                 Their expert team is universally recognized for delivering the best, most reliable <a href="https://pestraid.co.ke/" className="font-bold text-white hover:underline transition-colors" target="_blank" rel="noopener noreferrer">fumigation and general pest control services in {area.city}</a> and across the nation.
+                 Termites Control Services Kenya is a Pestraid Kenya service. Call 0710 907 628 for pest control and fumigation in {area.city}.
                </p>
             </div>
             <div className="md:w-1/3 text-right relative z-10">

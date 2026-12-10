@@ -5,6 +5,7 @@ import { getSortedPostsData } from "@/lib/markdown";
 export const metadata = {
   title: "Blog | Termite Control Education & News Kenya",
   description: "Read expert articles on termite control, prevention methods, costs, and extermination tips in Kenya.",
+  alternates: { canonical: "/blog" },
 };
 
 export default function BlogIndex() {

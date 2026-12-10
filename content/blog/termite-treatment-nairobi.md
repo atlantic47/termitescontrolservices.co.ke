@@ -15,12 +15,12 @@ If you are searching for termite treatment in Nairobi, this guide will walk you 
 Nairobi homeowners frequently attempt DIY termite control using diesel, used engine oil, kerosene, or over-the-counter pesticide sprays. These approaches share one critical failure: they kill surface termites while leaving the queen, the king, and the deep colony structure completely unaffected. Within weeks, the colony recovers, rebuilds, and resumes feeding.
 
 Effective termite treatment in Nairobi requires:
-- **Correct diagnosis** of species and infestation scope (see our guide on [signs of termite infestation in Kenya homes](/blog/signs-of-termite-infestation-in-kenya-homes))
+- **Correct diagnosis** of species and infestation scope (see our guide on [signs of termite infestation in Kenya homes](/blog/termite-inspection-nairobi))
 - **Registered termiticides** approved for use in Kenya by the Pest Control Products Board (PCPB)
 - **Professional application equipment** - high-pressure injection rods, soil trenching tools, and drilling equipment
 - **A treatment warranty** backed by scheduled follow-up inspections
 
-The [DIY vs Professional Termite Control](/blog/diy-vs-professional-termite-control) comparison in our blog shows clearly why professional treatment consistently delivers better results over a longer period.
+The DIY vs Professional Termite Control comparison in our blog shows clearly why professional treatment consistently delivers better results over a longer period.
 
 ## Termite Treatment Methods Available in Nairobi
 
@@ -46,7 +46,7 @@ For properties under construction, the most effective termite treatment in Nairo
 
 Where drilling or soil treatment is impractical - for example, in heritage buildings, fully tiled properties, or where treatment would disrupt a business - Pestraid Kenya deploys a **termite baiting network** around the perimeter. Monitoring stations installed in the soil are regularly checked; once termite activity is detected, they are loaded with a slow-acting bait that the workers carry back to the colony. Baiting is effective but typically takes longer to achieve colony elimination than direct soil barrier treatments.
 
-For a detailed comparison, read [Termite Baiting Systems vs Soil Treatments](/blog/termite-baiting-systems-vs-soil-treatments).
+For a detailed comparison, read [Termite Baiting Systems vs Soil Treatments](/blog/termite-soil-treatment-kenya).
 
 ### 4. Targeted Wood Treatment
 
@@ -122,5 +122,7 @@ Whether you have an active infestation, are building a new home, or simply want 
 
 - 📞 **Phone / WhatsApp:** [0710 907 628](tel:+254710907628)
 - 📧 **Email:** [sales@pestraid.co.ke](mailto:sales@pestraid.co.ke)
-- 🌐 **Website:** [www.pestraid.co.ke](https://pestraid.co.ke/)
+- 🌐 **Website:** [pestraid.co.ke](https://pestraid.co.ke/)
+- 🏢 **Office:** Argwings Kodhek Road, Rose Avenue, Nairobi
+- 🕒 **Hours:** Open 24 hours, 7 days
 - 📍 **Areas Served:** Nairobi, Mombasa, Kisumu, Nakuru, Thika, and all major Kenyan towns

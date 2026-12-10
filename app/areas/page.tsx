@@ -3,6 +3,12 @@ import Link from "next/link";
 import { ChevronRight, ShieldCheck, Droplets, FlaskConical, MapPin, Building, Home as HomeIcon } from "lucide-react";
 import Image from "next/image";
 
+export const metadata = {
+  title: "Termite Control Service Areas in Kenya | Termites Control Services Kenya",
+  description: "Termite inspection and treatment in Nairobi, Mombasa, Kisumu, Nakuru and surrounding towns. A Pestraid Kenya service. Call 0710 907 628.",
+  alternates: { canonical: "/areas" },
+};
+
 export default function AreasOverview() {
   const areas = [
     { city: "Nairobi", slug: "nairobi", desc: "Targeted termite control and inspections for homes and commercial buildings throughout the capital." },

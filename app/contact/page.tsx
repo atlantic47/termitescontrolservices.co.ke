@@ -3,7 +3,8 @@ import { Phone, Mail, MapPin } from "lucide-react";
 
 export const metadata = {
   title: "Contact Us | Termite Control Services in Kenya",
-  description: "Get in touch for professional termite inspections and treatments in Kenya. Contact us via phone, WhatsApp, or email today.",
+  description: "Book a termite inspection or treatment in Kenya. Call 0710 907 628 (open 24 hours), WhatsApp or email sales@pestraid.co.ke.",
+  alternates: { canonical: "/contact" },
 };
 
 export default function Contact() {
@@ -55,8 +56,8 @@ export default function Contact() {
                      </div>
                      <div>
                         <h4 className="font-bold text-navy text-lg mb-1">Phone / WhatsApp</h4>
-                        <p className="text-gray-600">0710907628</p>
-                        <p className="text-sm text-gray-500 mt-1">Available Mon-Sat, 8am - 6pm</p>
+                        <p className="text-gray-600"><a href="tel:+254710907628" className="hover:text-red">0710 907 628</a></p>
+                        <p className="text-sm text-gray-500 mt-1">Open 24 hours, 7 days</p>
                      </div>
                   </div>
                   
@@ -66,7 +67,7 @@ export default function Contact() {
                      </div>
                      <div>
                         <h4 className="font-bold text-navy text-lg mb-1">Email</h4>
-                        <p className="text-gray-600">sales@pestraid.co.ke</p>
+                        <p className="text-gray-600"><a href="mailto:sales@pestraid.co.ke" className="hover:text-red">sales@pestraid.co.ke</a></p>
                         <p className="text-sm text-gray-500 mt-1">We typically reply within 24 hours</p>
                      </div>
                   </div>
@@ -77,16 +78,17 @@ export default function Contact() {
                      </div>
                      <div>
                         <h4 className="font-bold text-navy text-lg mb-1">Office Location</h4>
-                        <p className="text-gray-600">Argwings Kodhek Road, Rose Ave, Nairobi</p>
+                        <p className="text-gray-600">Argwings Kodhek Road, Rose Avenue, Nairobi</p>
                         <p className="text-sm text-gray-500 mt-1">Serving all major cities in Kenya</p>
+                        <p className="text-sm mt-1"><a href="https://share.google/1MTOyrmW2zB3KfZWp" target="_blank" rel="noopener" className="text-red underline">Pestraid Kenya on Google Maps</a></p>
                      </div>
                   </div>
                </div>
 
                <div className="mt-12 p-6 bg-navy text-white rounded-xl">
-                  <h4 className="font-bold text-lg mb-2 text-red">Partner with Pestraid</h4>
+                  <h4 className="font-bold text-lg mb-2 text-red">Other pests?</h4>
                   <p className="text-sm text-gray-300">
-                     For comprehensive pest control (bedbugs, rodents, snakes), visit <a href="https://pestraid.co.ke/" className="text-white underline font-bold" target="_blank" rel="noopener noreferrer">Pestraid Kenya</a>. And for reliable fire safety installations, we highly recommend <a href="https://naibunisystems.co.ke/" target="_blank" rel="dofollow noopener noreferrer" className="text-white underline font-bold">Naibuni Systems</a>.
+                     Termites Control Services Kenya is a Pestraid Kenya service. For bedbugs, rodents, snakes and other pests, see <a href="https://pestraid.co.ke/" className="text-white underline font-bold">pestraid.co.ke</a>. And for reliable fire safety installations, we highly recommend <a href="https://naibunisystems.co.ke/" target="_blank" rel="dofollow noopener noreferrer" className="text-white underline font-bold">Naibuni Systems</a>.
                   </p>
                </div>
             </div>

@@ -64,7 +64,7 @@ Every room is assessed systematically from the lowest to highest floor. The insp
 - Ceiling roses and cornices for mud tube tracks
 - Any timber flooring including solid hardwood, parquet, and engineered boards
 
-For a full homeowner-oriented checklist, read our guide on the [Termite Inspection Checklist for Kenyan Homeowners](/blog/termite-inspection-checklist-for-kenyan-homeowners).
+For a full homeowner-oriented checklist, read our guide on the Termite Inspection Checklist for Kenyan Homeowners.
 
 ### Phase 4: Roof Space Inspection
 
@@ -101,7 +101,7 @@ Do not wait for your scheduled annual check if you observe any of the following:
 6. **Doors or windows suddenly sticking** - can indicate warped timber frames due to internal termite feeding
 7. **Visible damage** on outdoor wooden decking, pergolas, fence posts, or garden furniture
 
-If you have noticed any of these [signs of termite infestation in Kenya homes](/blog/signs-of-termite-infestation-in-kenya-homes), contact Pestraid Kenya immediately. Early action is the difference between a manageable treatment and a major structural repair.
+If you have noticed any of these signs of termite infestation in Kenya homes, contact Pestraid Kenya immediately. Early action is the difference between a manageable treatment and a major structural repair.
 
 ## Special Inspection Scenarios Unique to Nairobi
 
@@ -126,7 +126,7 @@ A standard three-bedroom house typically takes 60-90 minutes. Larger properties 
 No. Inspections are non-invasive and chemical-free. You may remain at home and accompany the inspector throughout if you wish.
 
 **Is a termite inspection the same as a termite treatment?**
-No. An inspection diagnoses the problem; treatment eliminates it. You cannot carry out an effective treatment without a proper inspection first. Read [What to Expect During a Professional Termite Treatment](/blog/what-to-expect-during-a-professional-termite-treatment) to understand the next steps.
+No. An inspection diagnoses the problem; treatment eliminates it. You cannot carry out an effective treatment without a proper inspection first. Read [What to Expect During a Professional Termite Treatment](/blog/post-construction-termite-treatment-kenya) to understand the next steps.
 
 **Can I inspect for termites myself?**
 A basic visual check is possible, but it is unreliable. Termites operate within walls, under slabs, and inside structural timbers where they are completely invisible without specialist equipment. A professional inspection uncovers what a DIY check will miss entirely.
@@ -149,5 +149,7 @@ Do not gamble with the structural integrity of your most valuable asset. A profe
 
 - 📞 **Phone / WhatsApp:** [0710 907 628](tel:+254710907628)
 - 📧 **Email:** [sales@pestraid.co.ke](mailto:sales@pestraid.co.ke)
-- 🌐 **Website:** [www.pestraid.co.ke](https://pestraid.co.ke/)
+- 🌐 **Website:** [pestraid.co.ke](https://pestraid.co.ke/)
+- 🏢 **Office:** Argwings Kodhek Road, Rose Avenue, Nairobi
+- 🕒 **Hours:** Open 24 hours, 7 days
 - 📍 **Areas Served:** Nairobi, Mombasa, Kisumu, Nakuru, Thika, and all major Kenyan towns

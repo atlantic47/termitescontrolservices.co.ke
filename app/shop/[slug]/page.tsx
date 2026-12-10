@@ -28,6 +28,7 @@ export async function generateMetadata({
   return {
     title: product.metaTitle,
     description: product.metaDescription,
+    alternates: { canonical: `/shop/${slug}` },
     keywords: `${product.name}, buy ${product.name} Kenya, ${product.activeIngredient} termiticide, termite pesticide Kenya`,
     openGraph: {
       title: product.metaTitle,
@@ -80,23 +81,8 @@ export default async function ProductPage({
       price: product.price,
       availability: "https://schema.org/InStock",
       url: `https://www.termitescontrolservices.co.ke/shop/${product.slug}`,
-      seller: { "@type": "Organization", name: "Pestraid Kenya" },
+      seller: { "@type": "LocalBusiness", "@id": "https://pestraid.co.ke/#business", name: "Pestraid Kenya" },
     },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: avgRating,
-      reviewCount: product.reviews.length,
-      bestRating: 5,
-      worstRating: 1,
-    },
-    review: product.reviews.map((r) => ({
-      "@type": "Review",
-      author: { "@type": "Person", name: r.name },
-      datePublished: r.date,
-      reviewRating: { "@type": "Rating", ratingValue: r.rating, bestRating: 5 },
-      reviewBody: r.text,
-    })),
-    brand: { "@type": "Brand", name: "Pestraid Kenya" },
   };
 
   return (

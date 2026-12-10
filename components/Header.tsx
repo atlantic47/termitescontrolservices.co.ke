@@ -23,8 +23,13 @@ export default function Header() {
       <Container>
         <div className="flex justify-between items-center h-20">
           <div className="flex-shrink-0 flex items-center">
-            <Link href="/" className="font-heading text-2xl md:text-3xl font-black text-navy uppercase tracking-tighter">
-              Pestraid <span className="text-red">Kenya</span>
+            <Link href="/" className="flex flex-col leading-none" aria-label="Termites Control Services Kenya, home">
+              <span className="font-heading text-xl md:text-2xl font-black text-navy uppercase tracking-tighter">
+                Termites <span className="text-red">Control</span> Services
+              </span>
+              <span className="text-[0.7rem] md:text-xs font-semibold text-gray-500 tracking-wide mt-1">
+                A Pestraid Kenya service
+              </span>
             </Link>
           </div>
           

@@ -30,7 +30,7 @@ By the time you notice:
 
 ...the colony has been present for a significant period. Post construction treatment stops the ongoing damage and prevents further colonization.
 
-Read our guide on [Signs of Termite Infestation in Kenya Homes](/blog/signs-of-termite-infestation-in-kenya-homes) to identify what to look for before calling us.
+Read our guide on [Signs of Termite Infestation in Kenya Homes](/blog/termite-inspection-nairobi) to identify what to look for before calling us.
 
 ## The Step-by-Step Post Construction Treatment Process
 
@@ -144,5 +144,7 @@ If your building has never been treated, or if the last treatment warranty has e
 
 - 📞 **Phone / WhatsApp:** [0710 907 628](tel:+254710907628)
 - 📧 **Email:** [sales@pestraid.co.ke](mailto:sales@pestraid.co.ke)
-- 🌐 **Website:** [www.pestraid.co.ke](https://pestraid.co.ke/)
+- 🌐 **Website:** [pestraid.co.ke](https://pestraid.co.ke/)
+- 🏢 **Office:** Argwings Kodhek Road, Rose Avenue, Nairobi
+- 🕒 **Hours:** Open 24 hours, 7 days
 - 📍 **Areas Served:** Nairobi, Mombasa, Kisumu, Nakuru, Thika, and all major Kenyan towns

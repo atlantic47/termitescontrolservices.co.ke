@@ -236,8 +236,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!service) return { title: "Service Not Found" };
   
   return {
-    title: `${service.title} | Expert Termite Services by Pestraid Kenya`,
+    title: `${service.title} in Kenya | Termites Control Services Kenya`,
     description: service.intro[0],
+    alternates: { canonical: `/services/${slug}` },
   };
 }
 
@@ -316,7 +317,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                   <div className="border-t border-white/20 pt-8 relative z-10">
                      <h4 className="font-heading text-xl font-bold uppercase mb-4 text-red">Comprehensive Pest Protection</h4>
                      <p className="mb-8 text-sm text-gray-300 leading-relaxed">
-                        While we specialize in targeted termite eradication like our {service.title}, we are incredibly proud to partner directly with <a href="https://pestraid.co.ke/" target="_blank" className="text-white font-bold underline hover:text-red transition-colors" rel="noopener noreferrer">Pestraid Kenya</a> for general pest issues. They provide the highly effective, <a href="https://pestraid.co.ke/" className="text-white font-medium underline hover:text-red transition-colors" target="_blank" rel="noopener noreferrer">reliable fumigation and pest control services in Kenya</a>—tackling everything from invasive rodents to severe bedbug infestations. To ensure complete property safety against fire emergencies, we also endorse <a href="https://naibunisystems.co.ke/product-category/fire-suppression-systems/" target="_blank" className="text-white font-bold underline hover:text-red transition-colors" rel="dofollow noopener noreferrer">Naibuni Systems</a> for critical fire suppression solutions.
+                        While we specialize in targeted termite eradication like our {service.title}, the same Pestraid Kenya team also handles general pest control and fumigation, from rodents to bedbugs. To ensure complete property safety against fire emergencies, we also endorse <a href="https://naibunisystems.co.ke/product-category/fire-suppression-systems/" target="_blank" className="text-white font-bold underline hover:text-red transition-colors" rel="dofollow noopener noreferrer">Naibuni Systems</a> for critical fire suppression solutions.
                      </p>
                      <Link href="/contact" className="bg-red text-white py-4 px-10 rounded-full font-black uppercase text-sm hover:bg-white hover:text-navy transition-all inline-flex items-center group shadow-xl shadow-red/20">
                         {service.linkText}
@@ -349,8 +350,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                   <div className="mt-10 p-6 bg-white rounded-2xl border border-gray-100 text-center shadow-sm">
                      <h5 className="font-heading text-lg font-bold uppercase text-navy mb-3">Need Immediate Help?</h5>
                      <p className="text-sm text-gray-600 mb-6 font-medium">Our emergency dispatch team is ready to respond.</p>
-                     <a href="tel:0710907628" className="w-full bg-navy text-white py-3 rounded-full font-bold uppercase text-sm inline-block hover:bg-gray-800 transition-colors">
-                        Call 0710907628
+                     <a href="tel:+254710907628" className="w-full bg-navy text-white py-3 rounded-full font-bold uppercase text-sm inline-block hover:bg-gray-800 transition-colors">
+                        Call 0710 907 628
                      </a>
                   </div>
 

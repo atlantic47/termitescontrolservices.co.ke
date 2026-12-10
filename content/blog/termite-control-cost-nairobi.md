@@ -113,7 +113,7 @@ Every year, Nairobi property owners call Pestraid Kenya after a cheap treatment 
 - **Incomplete application** - only accessible areas treated, leaving key entry points untreated
 - **No documentation** - no treatment report, no warranty, no certificate for banks or insurance purposes
 
-A failed termite treatment does not just waste money - it gives the colony months or years of additional feeding time, dramatically increasing structural damage costs. Read [DIY vs Professional Termite Control](/blog/diy-vs-professional-termite-control) for more context on why credentials matter.
+A failed termite treatment does not just waste money - it gives the colony months or years of additional feeding time, dramatically increasing structural damage costs. Read [DIY vs Professional Termite Control](/blog/termite-treatment-nairobi) for more context on why credentials matter.
 
 ## What Is Included in Pestraid Kenya's Termite Control Price?
 
@@ -137,7 +137,7 @@ Prices for equivalent work are broadly comparable across major Kenyan cities. Na
 Yes. Pestraid Kenya provides free quotes after a site inspection. Contact us to schedule your inspection.
 
 **Do I need termite control even if I have no visible infestation?**
-Absolutely. Many infestations are invisible until they cause significant damage. Annual inspections and a valid treatment warranty are the most cost-effective strategy. See [When to Call a Termite Exterminator](/blog/when-to-call-a-termite-exterminator) for guidance.
+Absolutely. Many infestations are invisible until they cause significant damage. Annual inspections and a valid treatment warranty are the most cost-effective strategy. See our guide to [termite inspection in Nairobi](/blog/termite-inspection-nairobi) for guidance.
 
 **Are there any hidden costs?**
 Pestraid Kenya provides fixed-price, all-inclusive quotes after inspection. There are no hidden costs. If additional work is discovered during treatment, we will inform you and seek approval before proceeding.
@@ -156,5 +156,7 @@ Contact Pestraid Kenya to schedule a free inspection and receive a detailed, fix
 
 - 📞 **Phone / WhatsApp:** [0710 907 628](tel:+254710907628)
 - 📧 **Email:** [sales@pestraid.co.ke](mailto:sales@pestraid.co.ke)
-- 🌐 **Website:** [www.pestraid.co.ke](https://pestraid.co.ke/)
+- 🌐 **Website:** [pestraid.co.ke](https://pestraid.co.ke/)
+- 🏢 **Office:** Argwings Kodhek Road, Rose Avenue, Nairobi
+- 🕒 **Hours:** Open 24 hours, 7 days
 - 📍 **Areas Served:** All Nairobi estates and surrounding counties. Mombasa, Kisumu, Nakuru, Thika, and all major Kenyan towns

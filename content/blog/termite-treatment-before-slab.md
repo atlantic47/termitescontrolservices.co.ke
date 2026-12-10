@@ -84,7 +84,7 @@ The consequences of skipping this stage can take years to manifest - but they ar
 
 **Remediation cost:** The post-infestation cost typically includes sub-slab drilling treatment (KES 20,000-60,000), structural timber replacement (KES 50,000-300,000+), and floor finish reinstatement. Far more than the KES 8,000-24,000 the pre-slab treatment would have cost.
 
-For real-world context on infestation costs, read our guides on [Termite Treatment Cost in Kenya](/blog/termite-treatment-cost-kenya) and [How Termites Damage Your Home's Foundation](/blog/how-termites-damage-your-home-s-foundation).
+For real-world context on infestation costs, read our guides on [Termite Treatment Cost in Kenya](/blog/termite-treatment-cost-kenya) and [How Termites Damage Your Home's Foundation](/blog/termite-treatment-existing-buildings).
 
 ## Coordinating Treatment Into Your Construction Programme
 
@@ -135,5 +135,7 @@ Termite treatment before the slab is the most cost-effective investment in your 
 
 - 📞 **Phone / WhatsApp:** [0710 907 628](tel:+254710907628)
 - 📧 **Email:** [sales@pestraid.co.ke](mailto:sales@pestraid.co.ke)
-- 🌐 **Website:** [www.pestraid.co.ke](https://pestraid.co.ke/)
+- 🌐 **Website:** [pestraid.co.ke](https://pestraid.co.ke/)
+- 🏢 **Office:** Argwings Kodhek Road, Rose Avenue, Nairobi
+- 🕒 **Hours:** Open 24 hours, 7 days
 - 📍 **Areas Served:** Nairobi, Mombasa, Kisumu, Nakuru, Thika, and all major Kenyan towns
